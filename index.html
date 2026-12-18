@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Christmas Sanctuary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =================================
+     HALAMAN PENGUNJUNG
+================================= -->
+<div id="visitorPage">
+
+  <header class="hero">
+    <div class="kicker">A little gift for your heart</div>
+    <h1 id="siteTitle">A Little Christmas Sanctuary 🎄</h1>
+    <p id="siteDescription">
+      Welcome to our little Christmas sanctuary.
+    </p>
+    <div class="ornaments">🎄 ✨ 🕯️ 🎁</div>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#game">Mini Game</a>
+    <a href="#letters">Secret Letters</a>
+    <a href="#reminder">Reminder</a>
+  </nav>
+
+  <main>
+
+    <section class="photo-area">
+      <img id="mainPhoto" class="main-photo hidden"
+           alt="Christmas photo">
+
+      <div id="photoPlaceholder">
+        <img src="natal.jpeg" alt="Ucapan Natal">
+      </div>
+    </section>
+
+    <section class="card" id="home">
+      <h2>Welcome to Christmas Sanctuary ❤️</h2>
+      <p id="welcomeText">
+        Sebuah tempat kecil untuk berbagi kehangatan Natal.
+      </p>
+    </section>
+
+    <section class="card" id="game">
+      <h2>🎁 Mini Christmas Game</h2>
+
+      <h3 id="gameQuestion">
+        Pertanyaan belum dibuat oleh pemilik.
+      </h3>
+
+      <div id="gameOptions"></div>
+      <p id="gameFeedback"></p>
+    </section>
+
+    <section class="card" id="letters">
+      <h2>💌 Secret Letters</h2>
+
+      <p>Masukkan password surat yang diberikan kepadamu.</p>
+
+      <input id="letterPassword" type="password"
+             placeholder="Masukkan password surat">
+
+      <button id="openLetterBtn">Buka Surat 💌</button>
+
+      <div id="letterResult" class="letter hidden"></div>
+    </section>
+
+    <section class="card" id="reminder">
+      <h2>⭐ A Little Reminder</h2>
+      <p id="reminderText">
+        Reminder belum ditulis oleh pemilik.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    Made with love · Christmas Sanctuary 🎄
+  </footer>
+
+</div>
+
+
+<!-- =================================
+     TOMBOL AKSES OWNER
+================================= -->
+<div class="owner-access" id="ownerAccess">
+  <button id="showOwnerLogin" class="secondary">
+    🔐 Owner Access
+  </button>
+</div>
+
+
+<!-- =================================
+     LOGIN OWNER
+================================= -->
+<section class="card hidden" id="ownerLogin">
+
+  <h2>🔐 Owner Login</h2>
+
+  <p>Masuk menggunakan akun khusus pemilik website.</p>
+
+  <form id="loginForm">
+
+    <label>Email</label>
+    <input id="ownerEmail" type="email"
+           placeholder="Email pemilik" required>
+
+    <label>Password</label>
+    <input id="ownerPassword" type="password"
+           placeholder="Password akun" required>
+
+    <button type="submit">Login Owner</button>
+
+  </form>
+
+  <p id="loginMessage"></p>
+
+  <button id="backToVisitor" class="secondary">
+    Kembali ke Website
+  </button>
+
+</section>
+
+
+<!-- =================================
+     OWNER CONTROL PANEL
+================================= -->
+<section class="card hidden" id="ownerPanel">
+
+  <div class="panel-heading">
+    <div>
+      <h2>🎀 Owner Control Panel</h2>
+      <p>Welcome, Website Owner!</p>
+    </div>
+
+    <button id="logoutBtn" class="danger">
+      Logout
+    </button>
+  </div>
+
+
+  <h3>⚙️ Pengaturan Website</h3>
+
+  <label>Judul Website</label>
+  <input id="editTitle"
+         placeholder="Masukkan judul website">
+
+  <label>Deskripsi Website</label>
+  <textarea id="editDescription"
+            placeholder="Masukkan deskripsi website"></textarea>
+
+  <label>Teks Sambutan</label>
+  <textarea id="editWelcome"
+            placeholder="Masukkan teks sambutan"></textarea>
+
+  <label>Foto Utama</label>
+  <input id="editPhoto" type="file" accept="image/*">
+
+  <label>Pertanyaan Mini Game</label>
+  <textarea id="editQuestion"
+            placeholder="Masukkan pertanyaan"></textarea>
+
+  <label>Jawaban Benar</label>
+  <input id="editCorrectAnswer"
+         placeholder="Masukkan jawaban benar">
+
+  <label>Opsi Jawaban (satu pilihan per baris)</label>
+  <textarea id="editOptions"
+            placeholder="Pilihan pertama&#10;Pilihan kedua&#10;Pilihan ketiga"></textarea>
+
+  <label>Reminder Natal</label>
+  <textarea id="editReminder"
+            placeholder="Tulis reminder Natal"></textarea>
+
+  <button id="saveSettingsBtn">
+    💾 Simpan Pengaturan
+  </button>
+
+  <p id="ownerMessage"></p>
+
+  <hr>
+
+
+  <h3>💌 Kelola Secret Letters</h3>
+
+  <input type="hidden" id="editingLetterId">
+
+  <label>Password Surat</label>
+  <input id="newLetterPassword"
+         placeholder="Buat password surat">
+
+  <label>Judul Surat</label>
+  <input id="newLetterTitle"
+         placeholder="Judul surat">
+
+  <label>Subjudul Surat</label>
+  <input id="newLetterSubtitle"
+         placeholder="Subjudul surat">
+
+  <label>Isi Surat</label>
+  <textarea id="newLetterBody" rows="7"
+            placeholder="Tulis isi surat di sini"></textarea>
+
+  <div class="button-row">
+    <button id="saveLetterBtn">
+      ＋ Simpan Surat
+    </button>
+
+    <button id="cancelEditBtn" class="secondary">
+      Batal Edit
+    </button>
+  </div>
+
+  <h3>📜 Daftar Surat</h3>
+
+  <div id="letterList">
+    Belum ada surat yang dibuat.
+  </div>
+
+</section>
+
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
