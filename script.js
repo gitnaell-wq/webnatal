@@ -5,8 +5,7 @@ import {
   signInWithEmailAndPassword,
   signOut,
   onAuthStateChanged
-} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
-
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
 import {
   getFirestore,
   doc,
@@ -33,8 +32,8 @@ import {
 // 1. FIREBASE CONFIGURATION
 // ==========================================
 
-const firebaseConfig = {
-  apiKey: "AIzaSyAnug8nfG5S5Z4vUoeJA1jSt4P4bX8f6o8w",
+  const firebaseConfig = {
+  apiKey: "AIzaSyAnug8nfG5S5Z4vUoeJA1jStP4bX8f6o8w",
   authDomain: "webnatal.firebaseapp.com",
   projectId: "webnatal",
   storageBucket: "webnatal.firebasestorage.app",
@@ -44,6 +43,7 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
 const auth = getAuth(app);
 const db = getFirestore(app);
 const storage = getStorage(app);
