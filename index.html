@@ -597,8 +597,8 @@ $("loginForm").addEventListener("submit", async (event) => {
 
   try {
 
-    if (OWNER_UID === "J1T7wEke4Gh0EJyhUuReK7BwIGv2") {
-      throw new Error("UID Owner belum kamu masukkan ke script.");
+   if (OWNER_UID === "MASUKKAN_UID_OWNER") {
+        throw new Error("UID Owner belum dimasukkan.")
     }
 
     const result = await signInWithEmailAndPassword(
@@ -645,7 +645,7 @@ onAuthStateChanged(auth, async (user) => {
 
   if (
     user &&
-    OWNER_UID !== "J1T7wEke4Gh0EJyhUuReK7BwIGv2" &&
+    OWNER_UID !== "MASUKAN_UID_OWNER" &&
     user.uid === OWNER_UID
   ) {
 
