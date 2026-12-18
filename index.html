@@ -1,95 +1,179 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>A Little Christmas Sanctuary</title>
+  <meta name="theme-color" content="#123d32">
+  <meta name="description" content="A Little Christmas Sanctuary - A little gift for your heart.">
+  <title>A Little Christmas Sanctuary 🎄</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!-- =================================
+<!-- SALJU -->
+<canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+<!-- =====================================
      HALAMAN PENGUNJUNG
-================================= -->
+===================================== -->
+
 <div id="visitorPage">
 
   <header class="hero">
-    <div class="kicker">A little gift for your heart</div>
+    <div class="hero-glow"></div>
+
+    <div class="kicker">✦ A little gift for your heart ✦</div>
+
     <h1 id="siteTitle">A Little Christmas Sanctuary 🎄</h1>
+
     <p id="siteDescription">
       Welcome to our little Christmas sanctuary.
     </p>
+
     <div class="ornaments">🎄 ✨ 🕯️ 🎁</div>
+
+    <div class="hero-bottom">❄ · ❄ · ❄</div>
   </header>
 
   <nav>
-    <a href="#home">Home</a>
-    <a href="#game">Mini Game</a>
-    <a href="#letters">Secret Letters</a>
-    <a href="#reminder">Reminder</a>
+    <a href="#home">⌂ Home</a>
+    <a href="#game">🎁 Mini Game</a>
+    <a href="#letters">💌 Secret Letters</a>
+    <a href="#reminder">⭐ Reminder</a>
   </nav>
 
   <main>
 
+    <!-- FOTO UTAMA -->
     <section class="photo-area">
-      <img id="mainPhoto" class="main-photo hidden"
-           alt="Christmas photo">
+
+      <div class="photo-decoration">✧ A CHRISTMAS MEMORY ✧</div>
+
+      <img
+        id="mainPhoto"
+        class="main-photo hidden"
+        alt="Christmas photo"
+      >
 
       <div id="photoPlaceholder">
         <img src="natal.jpeg" alt="Ucapan Natal">
       </div>
+
+      <div class="photo-caption">
+        A little moment, a little happiness, a little Christmas magic.
+      </div>
+
     </section>
 
+    <!-- HOME -->
     <section class="card" id="home">
+      <div class="section-icon">🎄</div>
+
+      <span class="small-heading">WELCOME TO OUR LITTLE WORLD</span>
+
       <h2>Welcome to Christmas Sanctuary ❤️</h2>
+
       <p id="welcomeText">
         Sebuah tempat kecil untuk berbagi kehangatan Natal.
+        Semoga setiap sudutnya membawa senyuman dan kebahagiaan.
       </p>
+
+      <div class="card-decoration">✦ ✧ ✦</div>
     </section>
 
+    <!-- MINI GAME -->
     <section class="card" id="game">
-      <h2>🎁 Mini Christmas Game</h2>
+      <div class="section-icon">🎁</div>
 
-      <h3 id="gameQuestion">
-        Pertanyaan belum dibuat oleh pemilik.
-      </h3>
+      <span class="small-heading">A LITTLE CHRISTMAS CHALLENGE</span>
 
-      <div id="gameOptions"></div>
-      <p id="gameFeedback"></p>
+      <h2>Mini Christmas Game</h2>
+
+      <p>Jawab pertanyaan di bawah ini dan temukan kejutan kecil!</p>
+
+      <div class="game-box">
+        <h3 id="gameQuestion">
+          Pertanyaan belum dibuat oleh pemilik.
+        </h3>
+
+        <div id="gameOptions"></div>
+
+        <p id="gameFeedback" aria-live="polite"></p>
+      </div>
     </section>
 
+    <!-- SECRET LETTERS -->
     <section class="card" id="letters">
-      <h2>💌 Secret Letters</h2>
+      <div class="section-icon">💌</div>
 
-      <p>Masukkan password surat yang diberikan kepadamu.</p>
+      <span class="small-heading">A MESSAGE JUST FOR YOU</span>
 
-      <input id="letterPassword" type="password"
-             placeholder="Masukkan password surat">
+      <h2>Secret Letters</h2>
 
-      <button id="openLetterBtn">Buka Surat 💌</button>
+      <p>
+        Ada pesan kecil yang menunggumu.
+        Masukkan password surat yang diberikan kepadamu.
+      </p>
+
+      <div class="letter-input-area">
+        <input
+          id="letterPassword"
+          type="password"
+          placeholder="Masukkan password surat..."
+          autocomplete="off"
+        >
+
+        <button id="openLetterBtn">
+          Buka Surat 💌
+        </button>
+      </div>
 
       <div id="letterResult" class="letter hidden"></div>
     </section>
 
+    <!-- REMINDER -->
     <section class="card" id="reminder">
-      <h2>⭐ A Little Reminder</h2>
+      <div class="section-icon">⭐</div>
+
+      <span class="small-heading">A LITTLE NOTE FOR YOUR HEART</span>
+
+      <h2>A Little Reminder</h2>
+
       <p id="reminderText">
         Reminder belum ditulis oleh pemilik.
       </p>
+
+      <div class="card-decoration">❄ ✧ ❄</div>
+    </section>
+
+    <!-- PENUTUP -->
+    <section class="closing-message">
+      <div class="closing-star">✧</div>
+      <h2>Merry Christmas 🎄</h2>
+      <p>
+        May your days be filled with warmth, love,
+        little surprises, and beautiful memories.
+      </p>
+      <div class="closing-star">✨</div>
     </section>
 
   </main>
 
   <footer>
-    Made with love · Christmas Sanctuary 🎄
+    <div>🎄 ✨ ❄ ✨ 🎄</div>
+    <p>Made with love · A Little Christmas Sanctuary</p>
+    <small>May this little place bring you happiness.</small>
   </footer>
 
 </div>
 
 
-<!-- =================================
-     TOMBOL AKSES OWNER
-================================= -->
+<!-- =====================================
+     OWNER ACCESS
+===================================== -->
+
 <div class="owner-access" id="ownerAccess">
   <button id="showOwnerLogin" class="secondary">
     🔐 Owner Access
@@ -97,45 +181,67 @@
 </div>
 
 
-<!-- =================================
-     LOGIN OWNER
-================================= -->
-<section class="card hidden" id="ownerLogin">
+<!-- =====================================
+     OWNER LOGIN
+===================================== -->
 
-  <h2>🔐 Owner Login</h2>
+<section class="card hidden account-panel" id="ownerLogin">
+
+  <div class="section-icon">🔐</div>
+
+  <span class="small-heading">SPECIAL ACCESS</span>
+
+  <h2>Owner Login</h2>
 
   <p>Masuk menggunakan akun khusus pemilik website.</p>
 
   <form id="loginForm">
 
     <label>Email</label>
-    <input id="ownerEmail" type="email"
-           placeholder="Email pemilik" required>
+
+    <input
+      id="ownerEmail"
+      type="email"
+      placeholder="Email pemilik"
+      autocomplete="username"
+      required
+    >
 
     <label>Password</label>
-    <input id="ownerPassword" type="password"
-           placeholder="Password akun" required>
 
-    <button type="submit">Login Owner</button>
+    <input
+      id="ownerPassword"
+      type="password"
+      placeholder="Password akun"
+      autocomplete="current-password"
+      required
+    >
+
+    <button type="submit" class="full-button">
+      Login Owner
+    </button>
 
   </form>
 
-  <p id="loginMessage"></p>
+  <p id="loginMessage" role="status"></p>
 
   <button id="backToVisitor" class="secondary">
-    Kembali ke Website
+    ← Kembali ke Website
   </button>
 
 </section>
 
 
-<!-- =================================
+<!-- =====================================
      OWNER CONTROL PANEL
-================================= -->
-<section class="card hidden" id="ownerPanel">
+===================================== -->
+
+<section class="card hidden account-panel" id="ownerPanel">
 
   <div class="panel-heading">
+
     <div>
+      <span class="small-heading">PRIVATE DASHBOARD</span>
       <h2>🎀 Owner Control Panel</h2>
       <p>Welcome, Website Owner!</p>
     </div>
@@ -143,72 +249,133 @@
     <button id="logoutBtn" class="danger">
       Logout
     </button>
+
   </div>
 
+  <hr>
+
+  <!-- WEBSITE SETTINGS -->
 
   <h3>⚙️ Pengaturan Website</h3>
 
   <label>Judul Website</label>
-  <input id="editTitle"
-         placeholder="Masukkan judul website">
+
+  <input
+    id="editTitle"
+    placeholder="Masukkan judul website"
+  >
 
   <label>Deskripsi Website</label>
-  <textarea id="editDescription"
-            placeholder="Masukkan deskripsi website"></textarea>
+
+  <textarea
+    id="editDescription"
+    placeholder="Masukkan deskripsi website"
+  ></textarea>
 
   <label>Teks Sambutan</label>
-  <textarea id="editWelcome"
-            placeholder="Masukkan teks sambutan"></textarea>
+
+  <textarea
+    id="editWelcome"
+    placeholder="Masukkan teks sambutan"
+  ></textarea>
 
   <label>Foto Utama</label>
-  <input id="editPhoto" type="file" accept="image/*">
 
-  <label>Pertanyaan Mini Game</label>
-  <textarea id="editQuestion"
-            placeholder="Masukkan pertanyaan"></textarea>
+  <input
+    id="editPhoto"
+    type="file"
+    accept="image/*"
+  >
 
-  <label>Jawaban Benar</label>
-  <input id="editCorrectAnswer"
-         placeholder="Masukkan jawaban benar">
-
-  <label>Opsi Jawaban (satu pilihan per baris)</label>
-  <textarea id="editOptions"
-            placeholder="Pilihan pertama&#10;Pilihan kedua&#10;Pilihan ketiga"></textarea>
-
-  <label>Reminder Natal</label>
-  <textarea id="editReminder"
-            placeholder="Tulis reminder Natal"></textarea>
-
-  <button id="saveSettingsBtn">
-    💾 Simpan Pengaturan
-  </button>
-
-  <p id="ownerMessage"></p>
+  <p class="field-note">
+    Format gambar: JPG, JPEG, PNG atau WEBP. Maksimal 5 MB.
+  </p>
 
   <hr>
 
+  <!-- GAME SETTINGS -->
+
+  <h3>🎁 Pengaturan Mini Game</h3>
+
+  <label>Pertanyaan</label>
+
+  <textarea
+    id="editQuestion"
+    placeholder="Masukkan pertanyaan"
+  ></textarea>
+
+  <label>Jawaban Benar</label>
+
+  <input
+    id="editCorrectAnswer"
+    placeholder="Masukkan jawaban benar"
+  >
+
+  <label>Opsi Jawaban (satu pilihan per baris)</label>
+
+  <textarea
+    id="editOptions"
+    placeholder="Pilihan pertama&#10;Pilihan kedua&#10;Pilihan ketiga"
+  ></textarea>
+
+  <hr>
+
+  <!-- REMINDER SETTINGS -->
+
+  <h3>⭐ Pengaturan Reminder</h3>
+
+  <label>Reminder Natal</label>
+
+  <textarea
+    id="editReminder"
+    placeholder="Tulis reminder Natal"
+  ></textarea>
+
+  <button id="saveSettingsBtn" class="full-button">
+    💾 Simpan Pengaturan
+  </button>
+
+  <p id="ownerMessage" role="status"></p>
+
+  <hr>
+
+  <!-- LETTER MANAGEMENT -->
 
   <h3>💌 Kelola Secret Letters</h3>
 
   <input type="hidden" id="editingLetterId">
 
   <label>Password Surat</label>
-  <input id="newLetterPassword"
-         placeholder="Buat password surat">
+
+  <input
+    id="newLetterPassword"
+    placeholder="Buat password surat"
+  >
 
   <label>Judul Surat</label>
-  <input id="newLetterTitle"
-         placeholder="Judul surat">
+
+  <input
+    id="newLetterTitle"
+    placeholder="Judul surat"
+  >
 
   <label>Subjudul Surat</label>
-  <input id="newLetterSubtitle"
-         placeholder="Subjudul surat">
+
+  <input
+    id="newLetterSubtitle"
+    placeholder="Subjudul surat"
+  >
 
   <label>Isi Surat</label>
-  <textarea id="newLetterBody" rows="7"
-            placeholder="Tulis isi surat di sini"></textarea>
+
+  <textarea
+    id="newLetterBody"
+    rows="7"
+    placeholder="Tulis isi surat di sini"
+  ></textarea>
 
   <div class="button-row">
+
     <button id="saveLetterBtn">
       ＋ Simpan Surat
     </button>
@@ -216,6 +383,7 @@
     <button id="cancelEditBtn" class="secondary">
       Batal Edit
     </button>
+
   </div>
 
   <h3>📜 Daftar Surat</h3>
@@ -227,7 +395,1139 @@
 </section>
 
 
-<script type="module" src="script.js"></script>
+<!-- =====================================
+     FIREBASE + JAVASCRIPT
+===================================== -->
+
+<script type="module">
+
+// =====================================
+// 1. IMPORT FIREBASE
+// =====================================
+
+import {
+  initializeApp
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+
+import {
+  getAnalytics,
+  isSupported
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  signOut,
+  onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+import {
+  getFirestore,
+  doc,
+  getDoc,
+  setDoc,
+  collection,
+  getDocs,
+  addDoc,
+  updateDoc,
+  deleteDoc,
+  query,
+  where,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+import {
+  getStorage,
+  ref,
+  uploadBytes,
+  getDownloadURL
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-storage.js";
+
+
+// =====================================
+// 2. FIREBASE CONFIGURATION
+// =====================================
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAnug8nfG5S5Z4vUoeJA1jStP4bX8f6o8w",
+  authDomain: "webnatal.firebaseapp.com",
+  projectId: "webnatal",
+  storageBucket: "webnatal.firebasestorage.app",
+  messagingSenderId: "575416284266",
+  appId: "1:575416284266:web:e6549a85b5f21050788613",
+  measurementId: "G-8Q6J9KKWC3"
+};
+
+
+// =====================================
+// 3. INITIALIZE FIREBASE
+// =====================================
+
+const app = initializeApp(firebaseConfig);
+
+const auth = getAuth(app);
+
+const db = getFirestore(app);
+
+const storage = getStorage(app);
+
+
+// Analytics hanya tambahan, bukan syarat website berjalan.
+isSupported()
+  .then((supported) => {
+    if (supported) {
+      getAnalytics(app);
+    }
+  })
+  .catch((error) => {
+    console.warn("Analytics tidak tersedia:", error);
+  });
+
+
+// =====================================
+// 4. OWNER UID
+// =====================================
+
+// GANTI DENGAN UID OWNER DARI FIREBASE AUTH
+
+const OWNER_UID = "MASUKKAN_UID_OWNER";
+
+const $ = (id) => document.getElementById(id);
+
+let currentCorrectAnswer = "";
+
+
+// =====================================
+// 5. NAVIGASI HALAMAN
+// =====================================
+
+function showVisitor() {
+
+  $("visitorPage").classList.remove("hidden");
+
+  $("ownerAccess").classList.remove("hidden");
+
+  $("ownerLogin").classList.add("hidden");
+
+  $("ownerPanel").classList.add("hidden");
+
+}
+
+
+function showLogin() {
+
+  $("visitorPage").classList.add("hidden");
+
+  $("ownerAccess").classList.add("hidden");
+
+  $("ownerLogin").classList.remove("hidden");
+
+  $("ownerPanel").classList.add("hidden");
+
+  $("ownerLogin").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+
+}
+
+
+function showDashboard() {
+
+  $("visitorPage").classList.add("hidden");
+
+  $("ownerAccess").classList.add("hidden");
+
+  $("ownerLogin").classList.add("hidden");
+
+  $("ownerPanel").classList.remove("hidden");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+}
+
+
+// =====================================
+// 6. OWNER ACCESS BUTTON
+// =====================================
+
+$("showOwnerLogin").addEventListener("click", () => {
+
+  $("loginMessage").textContent = "";
+
+  showLogin();
+
+});
+
+
+$("backToVisitor").addEventListener("click", () => {
+
+  showVisitor();
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+});
+
+
+// =====================================
+// 7. OWNER LOGIN
+// =====================================
+
+$("loginForm").addEventListener("submit", async (event) => {
+
+  event.preventDefault();
+
+  const email = $("ownerEmail").value.trim();
+
+  const password = $("ownerPassword").value;
+
+  const button = $("loginForm").querySelector(
+    'button[type="submit"]'
+  );
+
+  button.disabled = true;
+
+  $("loginMessage").textContent = "Sedang masuk...";
+
+  try {
+
+    if (OWNER_UID === "MASUKKAN_UID_OWNER") {
+      throw new Error("UID Owner belum kamu masukkan ke script.");
+    }
+
+    const result = await signInWithEmailAndPassword(
+      auth,
+      email,
+      password
+    );
+
+    if (result.user.uid !== OWNER_UID) {
+
+      await signOut(auth);
+
+      $("loginMessage").textContent =
+        "Akun ini bukan akun Owner.";
+
+      return;
+
+    }
+
+    $("loginMessage").textContent =
+      "Login berhasil!";
+
+  } catch (error) {
+
+    console.error("Login error:", error);
+
+    $("loginMessage").textContent =
+      "Login gagal: " + error.message;
+
+  } finally {
+
+    button.disabled = false;
+
+  }
+
+});
+
+
+// =====================================
+// 8. AUTHENTICATION CHECK
+// =====================================
+
+onAuthStateChanged(auth, async (user) => {
+
+  if (
+    user &&
+    OWNER_UID !== "MASUKKAN_UID_OWNER" &&
+    user.uid === OWNER_UID
+  ) {
+
+    showDashboard();
+
+    await loadSettings();
+
+    await loadLetters();
+
+  } else {
+
+    if (user) {
+      await signOut(auth);
+    }
+
+    showVisitor();
+
+  }
+
+});
+
+
+// =====================================
+// 9. LOGOUT
+// =====================================
+
+$("logoutBtn").addEventListener("click", async () => {
+
+  try {
+
+    await signOut(auth);
+
+    clearLetterForm();
+
+    showVisitor();
+
+  } catch (error) {
+
+    console.error(error);
+
+    alert("Logout gagal: " + error.message);
+
+  }
+
+});
+
+
+// =====================================
+// 10. LOAD WEBSITE SETTINGS
+// =====================================
+
+async function loadSettings() {
+
+  try {
+
+    const snapshot = await getDoc(
+      doc(db, "site", "settings")
+    );
+
+    if (!snapshot.exists()) {
+
+      $("gameQuestion").textContent =
+        "Pertanyaan belum dibuat oleh pemilik.";
+
+      return;
+
+    }
+
+    const data = snapshot.data();
+
+
+    // KONTEN PENGUNJUNG
+
+    $("siteTitle").textContent =
+      data.title || "A Little Christmas Sanctuary 🎄";
+
+    $("siteDescription").textContent =
+      data.description || "Welcome to our little Christmas sanctuary.";
+
+    $("welcomeText").textContent =
+      data.welcomeText ||
+      "Sebuah tempat kecil untuk berbagi kehangatan Natal.";
+
+    $("reminderText").textContent =
+      data.reminder || "Reminder belum ditulis oleh pemilik.";
+
+
+    // FOTO UTAMA
+
+    if (data.photoURL) {
+
+      $("mainPhoto").src = data.photoURL;
+
+      $("mainPhoto").classList.remove("hidden");
+
+      $("photoPlaceholder").classList.add("hidden");
+
+    } else {
+
+      $("mainPhoto").classList.add("hidden");
+
+      $("photoPlaceholder").classList.remove("hidden");
+
+    }
+
+
+    // MINI GAME
+
+    $("gameQuestion").textContent =
+      data.gameQuestion || "Pertanyaan belum dibuat oleh pemilik.";
+
+    currentCorrectAnswer =
+      data.correctAnswer || "";
+
+    renderGameOptions(data.options || []);
+
+
+    // FORM OWNER
+
+    $("editTitle").value = data.title || "";
+
+    $("editDescription").value = data.description || "";
+
+    $("editWelcome").value = data.welcomeText || "";
+
+    $("editReminder").value = data.reminder || "";
+
+    $("editQuestion").value = data.gameQuestion || "";
+
+    $("editCorrectAnswer").value =
+      data.correctAnswer || "";
+
+    $("editOptions").value =
+      (data.options || []).join("\n");
+
+
+  } catch (error) {
+
+    console.error("Gagal memuat pengaturan:", error);
+
+    $("ownerMessage").textContent =
+      "Gagal memuat data: " + error.message;
+
+  }
+
+}
+
+
+// =====================================
+// 11. MINI GAME
+// =====================================
+
+function renderGameOptions(options) {
+
+  const container = $("gameOptions");
+
+  container.replaceChildren();
+
+  $("gameFeedback").textContent = "";
+
+  options.forEach((option) => {
+
+    const button = document.createElement("button");
+
+    button.type = "button";
+
+    button.textContent = option;
+
+    button.addEventListener("click", () => {
+
+      if (!currentCorrectAnswer) {
+
+        $("gameFeedback").textContent =
+          "Mini game belum diatur oleh pemilik.";
+
+        return;
+
+      }
+
+      if (
+        option.trim().toLowerCase() ===
+        currentCorrectAnswer.trim().toLowerCase()
+      ) {
+
+        $("gameFeedback").textContent =
+          "🎉 Benar! Selamat, jawaban kamu tepat!";
+
+        button.classList.add("correct-answer");
+
+      } else {
+
+        $("gameFeedback").textContent =
+          "🎄 Belum tepat. Coba lagi!";
+
+      }
+
+    });
+
+    container.appendChild(button);
+
+  });
+
+}
+
+
+// =====================================
+// 12. SAVE WEBSITE SETTINGS
+// =====================================
+
+$("saveSettingsBtn").addEventListener("click", async () => {
+
+  const button = $("saveSettingsBtn");
+
+  try {
+
+    button.disabled = true;
+
+    $("ownerMessage").textContent =
+      "Sedang menyimpan pengaturan...";
+
+
+    let photoURL = "";
+
+    const file = $("editPhoto").files[0];
+
+
+    // UPLOAD FOTO
+
+    if (file) {
+
+      if (!file.type.startsWith("image/")) {
+        throw new Error("File harus berupa gambar.");
+      }
+
+      if (file.size > 5 * 1024 * 1024) {
+        throw new Error("Ukuran gambar maksimal 5 MB.");
+      }
+
+      const safeName = file.name.replace(
+        /[^a-zA-Z0-9._-]/g,
+        "_"
+      );
+
+      const imageRef = ref(
+        storage,
+        "site-images/" + Date.now() + "-" + safeName
+      );
+
+      await uploadBytes(imageRef, file);
+
+      photoURL = await getDownloadURL(imageRef);
+
+    }
+
+
+    // OPSI GAME
+
+    const options = $("editOptions").value
+      .split("\n")
+      .map(item => item.trim())
+      .filter(item => item !== "");
+
+
+    // DATA WEBSITE
+
+    const settings = {
+
+      title: $("editTitle").value.trim(),
+
+      description: $("editDescription").value.trim(),
+
+      welcomeText: $("editWelcome").value.trim(),
+
+      reminder: $("editReminder").value.trim(),
+
+      gameQuestion: $("editQuestion").value.trim(),
+
+      correctAnswer: $("editCorrectAnswer").value.trim(),
+
+      options: options,
+
+      updatedAt: serverTimestamp()
+
+    };
+
+
+    if (photoURL) {
+      settings.photoURL = photoURL;
+    }
+
+
+    await setDoc(
+      doc(db, "site", "settings"),
+      settings,
+      { merge: true }
+    );
+
+
+    $("ownerMessage").textContent =
+      "🎄 Pengaturan berhasil disimpan!";
+
+    $("editPhoto").value = "";
+
+    await loadSettings();
+
+
+  } catch (error) {
+
+    console.error("Save settings error:", error);
+
+    $("ownerMessage").textContent =
+      "Gagal menyimpan: " + error.message;
+
+  } finally {
+
+    button.disabled = false;
+
+  }
+
+});
+
+
+// =====================================
+// 13. LOAD SECRET LETTERS
+// =====================================
+
+async function loadLetters() {
+
+  const container = $("letterList");
+
+  container.replaceChildren();
+
+  try {
+
+    const snapshot = await getDocs(
+      collection(db, "letters")
+    );
+
+    if (snapshot.empty) {
+
+      container.textContent =
+        "Belum ada surat yang dibuat.";
+
+      return;
+
+    }
+
+
+    snapshot.forEach((item) => {
+
+      const letter = item.data();
+
+      const card = document.createElement("div");
+
+      card.className = "letter-item";
+
+
+      const title = document.createElement("h4");
+
+      title.textContent = letter.title || "Tanpa judul";
+
+
+      const editButton = document.createElement("button");
+
+      editButton.type = "button";
+
+      editButton.textContent = "✏️ Edit";
+
+      editButton.addEventListener("click", () => {
+
+        editLetter(item.id, letter);
+
+      });
+
+
+      const deleteButton = document.createElement("button");
+
+      deleteButton.type = "button";
+
+      deleteButton.textContent = "🗑 Hapus";
+
+      deleteButton.className = "danger";
+
+      deleteButton.addEventListener("click", () => {
+
+        deleteLetter(item.id);
+
+      });
+
+
+      card.append(title, editButton, deleteButton);
+
+      container.appendChild(card);
+
+    });
+
+
+  } catch (error) {
+
+    console.error("Gagal memuat surat:", error);
+
+    container.textContent =
+      "Gagal memuat daftar surat.";
+
+  }
+
+}
+
+
+// =====================================
+// 14. ADD / UPDATE SECRET LETTER
+// =====================================
+
+$("saveLetterBtn").addEventListener("click", async () => {
+
+  const id = $("editingLetterId").value;
+
+  const password = $("newLetterPassword").value.trim();
+
+  const title = $("newLetterTitle").value.trim();
+
+  const subtitle = $("newLetterSubtitle").value.trim();
+
+  const body = $("newLetterBody").value.trim();
+
+
+  if (!password || !title || !body) {
+
+    alert("Password, judul, dan isi surat wajib diisi!");
+
+    return;
+
+  }
+
+
+  const button = $("saveLetterBtn");
+
+  try {
+
+    button.disabled = true;
+
+
+    const letterData = {
+
+      password,
+
+      title,
+
+      subtitle,
+
+      body,
+
+      updatedAt: serverTimestamp()
+
+    };
+
+
+    if (id) {
+
+      await updateDoc(
+        doc(db, "letters", id),
+        letterData
+      );
+
+    } else {
+
+      await addDoc(
+        collection(db, "letters"),
+        {
+          ...letterData,
+          createdAt: serverTimestamp()
+        }
+      );
+
+    }
+
+
+    clearLetterForm();
+
+    await loadLetters();
+
+    alert("💌 Surat berhasil disimpan!");
+
+
+  } catch (error) {
+
+    console.error(error);
+
+    alert("Gagal menyimpan surat: " + error.message);
+
+  } finally {
+
+    button.disabled = false;
+
+  }
+
+});
+
+
+// =====================================
+// 15. EDIT LETTER
+// =====================================
+
+function editLetter(id, letter) {
+
+  $("editingLetterId").value = id;
+
+  $("newLetterPassword").value =
+    letter.password || "";
+
+  $("newLetterTitle").value =
+    letter.title || "";
+
+  $("newLetterSubtitle").value =
+    letter.subtitle || "";
+
+  $("newLetterBody").value =
+    letter.body || "";
+
+
+  $("saveLetterBtn").textContent =
+    "💾 Update Surat";
+
+
+  $("ownerPanel").scrollIntoView({
+    behavior: "smooth"
+  });
+
+}
+
+
+// =====================================
+// 16. CLEAR LETTER FORM
+// =====================================
+
+function clearLetterForm() {
+
+  $("editingLetterId").value = "";
+
+  $("newLetterPassword").value = "";
+
+  $("newLetterTitle").value = "";
+
+  $("newLetterSubtitle").value = "";
+
+  $("newLetterBody").value = "";
+
+
+  $("saveLetterBtn").textContent =
+    "＋ Simpan Surat";
+
+}
+
+
+$("cancelEditBtn").addEventListener("click", () => {
+
+  clearLetterForm();
+
+});
+
+
+// =====================================
+// 17. DELETE LETTER
+// =====================================
+
+async function deleteLetter(id) {
+
+  if (!confirm("Yakin ingin menghapus surat ini?")) {
+    return;
+  }
+
+  try {
+
+    await deleteDoc(
+      doc(db, "letters", id)
+    );
+
+    await loadLetters();
+
+    alert("Surat berhasil dihapus!");
+
+  } catch (error) {
+
+    console.error(error);
+
+    alert("Gagal menghapus surat: " + error.message);
+
+  }
+
+}
+
+
+// =====================================
+// 18. OPEN SECRET LETTER
+// =====================================
+
+$("openLetterBtn").addEventListener("click", async () => {
+
+  const password = $("letterPassword").value.trim();
+
+  const result = $("letterResult");
+
+  if (!password) {
+
+    alert("Masukkan password surat terlebih dahulu!");
+
+    return;
+
+  }
+
+
+  const button = $("openLetterBtn");
+
+  try {
+
+    button.disabled = true;
+
+    button.textContent = "Membuka surat...";
+
+    const q = query(
+      collection(db, "letters"),
+      where("password", "==", password)
+    );
+
+    const snapshot = await getDocs(q);
+
+
+    result.replaceChildren();
+
+    result.classList.remove("hidden");
+
+
+    if (snapshot.empty) {
+
+      result.textContent =
+        "Password salah atau surat tidak ditemukan.";
+
+      return;
+
+    }
+
+
+    const letter = snapshot.docs[0].data();
+
+
+    const title = document.createElement("h3");
+
+    title.textContent = letter.title || "";
+
+
+    const subtitle = document.createElement("h4");
+
+    subtitle.textContent = letter.subtitle || "";
+
+
+    const body = document.createElement("p");
+
+    body.textContent = letter.body || "";
+
+
+    result.append(title, subtitle, body);
+
+    result.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest"
+    });
+
+
+  } catch (error) {
+
+    console.error(error);
+
+    result.classList.remove("hidden");
+
+    result.textContent =
+      "Gagal membuka surat. Periksa koneksi dan aturan Firebase.";
+
+  } finally {
+
+    button.disabled = false;
+
+    button.textContent = "Buka Surat 💌";
+
+  }
+
+});
+
+
+// =====================================
+// 19. CHRISTMAS SNOW ANIMATION
+// =====================================
+
+function initChristmasSnow() {
+
+  const canvas = $("snowCanvas");
+
+  if (!canvas) return;
+
+  const ctx = canvas.getContext("2d");
+
+  if (!ctx) return;
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (reducedMotion) return;
+
+  let width = 0;
+
+  let height = 0;
+
+  let flakes = [];
+
+  let animationId = null;
+
+  const maxFlakes = 120;
+
+
+  function createFlake() {
+
+    return {
+
+      x: Math.random() * width,
+
+      y: Math.random() * height,
+
+      radius: Math.random() * 2.2 + 0.7,
+
+      speed: Math.random() * 1.2 + 0.4,
+
+      wind: Math.random() * 0.5 - 0.25,
+
+      opacity: Math.random() * 0.55 + 0.35,
+
+      phase: Math.random() * Math.PI * 2
+
+    };
+
+  }
+
+
+  function resizeCanvas() {
+
+    const dpr = Math.min(
+      window.devicePixelRatio || 1,
+      2
+    );
+
+    width = window.innerWidth;
+
+    height = window.innerHeight;
+
+    canvas.width = width * dpr;
+
+    canvas.height = height * dpr;
+
+    ctx.setTransform(
+      dpr,
+      0,
+      0,
+      dpr,
+      0,
+      0
+    );
+
+
+    const amount = Math.min(
+      maxFlakes,
+      Math.max(35, Math.floor(width / 10))
+    );
+
+    flakes = Array.from(
+      { length: amount },
+      createFlake
+    );
+
+  }
+
+
+  function animateSnow() {
+
+    ctx.clearRect(0, 0, width, height);
+
+    flakes.forEach((flake) => {
+
+      flake.y += flake.speed;
+
+      flake.phase += 0.015;
+
+      flake.x +=
+        flake.wind + Math.sin(flake.phase) * 0.3;
+
+
+      if (flake.y > height + 5) {
+
+        flake.y = -5;
+
+        flake.x = Math.random() * width;
+
+      }
+
+      if (flake.x > width + 5) {
+        flake.x = -5;
+      }
+
+      if (flake.x < -5) {
+        flake.x = width + 5;
+      }
+
+
+      ctx.beginPath();
+
+      ctx.arc(
+        flake.x,
+        flake.y,
+        flake.radius,
+        0,
+        Math.PI * 2
+      );
+
+      ctx.fillStyle =
+        `rgba(255,255,255,${flake.opacity})`;
+
+      ctx.shadowColor = "#ffffff";
+
+      ctx.shadowBlur = 5;
+
+      ctx.fill();
+
+    });
+
+    ctx.shadowBlur = 0;
+
+    animationId = requestAnimationFrame(animateSnow);
+
+  }
+
+
+  function handleVisibility() {
+
+    if (document.hidden) {
+
+      if (animationId !== null) {
+        cancelAnimationFrame(animationId);
+        animationId = null;
+      }
+
+    } else if (animationId === null) {
+
+      animateSnow();
+
+    }
+
+  }
+
+
+  resizeCanvas();
+
+  window.addEventListener("resize", resizeCanvas);
+
+  document.addEventListener(
+    "visibilitychange",
+    handleVisibility
+  );
+
+  animateSnow();
+
+}
+
+
+// =====================================
+// 20. INITIALIZE WEBSITE
+// =====================================
+
+showVisitor();
+
+initChristmasSnow();
+
+loadSettings();
+
+</script>
 
 </body>
 </html>
