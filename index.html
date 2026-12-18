@@ -5,1529 +5,1117 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#123d32">
-  <meta name="description" content="A Little Christmas Sanctuary - A little gift for your heart.">
+  <meta name="description" content="A Little Christmas Sanctuary — a little gift for your heart.">
   <title>A Little Christmas Sanctuary 🎄</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- SALJU -->
-<canvas id="snowCanvas" aria-hidden="true"></canvas>
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
 
-<!-- =====================================
-     HALAMAN PENGUNJUNG
-===================================== -->
+  <!-- VISITOR WEBSITE -->
+  <div id="visitorPage">
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <div class="kicker">✦ A little gift for your heart ✦</div>
+      <h1 id="siteTitle">A Little Christmas Sanctuary 🎄</h1>
+      <p id="siteDescription">Welcome to our little Christmas sanctuary.</p>
+      <div class="ornaments">🎄 ✨ 🕯️ 🎁</div>
+      <div class="hero-bottom">❄ · ❄ · ❄</div>
+    </header>
 
-<div id="visitorPage">
+    <nav>
+      <a href="#home">⌂ Home</a>
+      <a href="#game">🎁 Mini Game</a>
+      <a href="#letters">💌 Secret Letters</a>
+      <a href="#reminder">⭐ Reminder</a>
+    </nav>
 
-  <header class="hero">
-    <div class="hero-glow"></div>
+    <main>
+      <section class="photo-area">
+        <div class="photo-decoration">✧ A CHRISTMAS MEMORY ✧</div>
+        <img id="mainPhoto" class="main-photo hidden" alt="Christmas photo">
+        <div id="photoPlaceholder">
+          <img src="natal.jpeg" alt="Ucapan Natal">
+        </div>
+        <div class="photo-caption">
+          A little moment, a little happiness, a little Christmas magic.
+        </div>
+      </section>
 
-    <div class="kicker">✦ A little gift for your heart ✦</div>
+      <section class="card" id="home">
+        <div class="section-icon">🎄</div>
+        <span class="small-heading">WELCOME TO OUR LITTLE WORLD</span>
+        <h2>Welcome to Christmas Sanctuary ❤️</h2>
+        <p id="welcomeText">
+          Sebuah tempat kecil untuk berbagi kehangatan Natal.
+          Semoga setiap sudutnya membawa senyuman dan kebahagiaan.
+        </p>
+        <div class="card-decoration">✦ ✧ ✦</div>
+      </section>
 
-    <h1 id="siteTitle">A Little Christmas Sanctuary 🎄</h1>
+      <section class="card" id="game">
+        <div class="section-icon">🎁</div>
+        <span class="small-heading">A LITTLE CHRISTMAS CHALLENGE</span>
+        <h2>Mini Christmas Game</h2>
+        <p>Jawab pertanyaan yang dibuat oleh pemilik website.</p>
+        <div id="visitorQuestions" class="question-list">
+          <p class="muted">Memuat pertanyaan...</p>
+        </div>
+      </section>
 
-    <p id="siteDescription">
-      Welcome to our little Christmas sanctuary.
-    </p>
+      <section class="card" id="letters">
+        <div class="section-icon">💌</div>
+        <span class="small-heading">A MESSAGE JUST FOR YOU</span>
+        <h2>Secret Letters</h2>
+        <p>
+          Ada pesan kecil yang menunggumu.
+          Masukkan password surat yang diberikan kepadamu.
+        </p>
+        <div class="letter-input-area">
+          <input id="letterPassword" type="password"
+            placeholder="Masukkan password surat..."
+            autocomplete="off" maxlength="120">
+          <button id="openLetterBtn" type="button">Buka Surat 💌</button>
+        </div>
+        <p id="letterStatus" class="status-text" role="status"></p>
+        <div id="letterResult" class="letter hidden"></div>
+      </section>
 
-    <div class="ornaments">🎄 ✨ 🕯️ 🎁</div>
+      <section class="card" id="reminder">
+        <div class="section-icon">⭐</div>
+        <span class="small-heading">A LITTLE NOTE FOR YOUR HEART</span>
+        <h2>A Little Reminder</h2>
+        <p id="reminderText">Reminder belum ditulis oleh pemilik.</p>
+        <div class="card-decoration">❄ ✧ ❄</div>
+      </section>
 
-    <div class="hero-bottom">❄ · ❄ · ❄</div>
-  </header>
+      <section class="closing-message">
+        <div class="closing-star">✧</div>
+        <h2>Merry Christmas 🎄</h2>
+        <p>
+          May your days be filled with warmth, love,
+          little surprises, and beautiful memories.
+        </p>
+        <div class="closing-star">✨</div>
+      </section>
+    </main>
 
-  <nav>
-    <a href="#home">⌂ Home</a>
-    <a href="#game">🎁 Mini Game</a>
-    <a href="#letters">💌 Secret Letters</a>
-    <a href="#reminder">⭐ Reminder</a>
-  </nav>
+    <footer>
+      <div>🎄 ✨ ❄ ✨ 🎄</div>
+      <p>Made with love · A Little Christmas Sanctuary</p>
+      <small>May this little place bring you happiness.</small>
+    </footer>
+  </div>
 
-  <main>
-
-    <!-- FOTO UTAMA -->
-    <section class="photo-area">
-
-      <div class="photo-decoration">✧ A CHRISTMAS MEMORY ✧</div>
-
-      <img
-        id="mainPhoto"
-        class="main-photo hidden"
-        alt="Christmas photo"
-      >
-
-      <div id="photoPlaceholder">
-        <img src="natal.jpeg" alt="Ucapan Natal">
-      </div>
-
-      <div class="photo-caption">
-        A little moment, a little happiness, a little Christmas magic.
-      </div>
-
-    </section>
-
-    <!-- HOME -->
-    <section class="card" id="home">
-      <div class="section-icon">🎄</div>
-
-      <span class="small-heading">WELCOME TO OUR LITTLE WORLD</span>
-
-      <h2>Welcome to Christmas Sanctuary ❤️</h2>
-
-      <p id="welcomeText">
-        Sebuah tempat kecil untuk berbagi kehangatan Natal.
-        Semoga setiap sudutnya membawa senyuman dan kebahagiaan.
-      </p>
-
-      <div class="card-decoration">✦ ✧ ✦</div>
-    </section>
-
-    <!-- MINI GAME -->
-    <section class="card" id="game">
-      <div class="section-icon">🎁</div>
-
-      <span class="small-heading">A LITTLE CHRISTMAS CHALLENGE</span>
-
-      <h2>Mini Christmas Game</h2>
-
-      <p>Jawab pertanyaan di bawah ini dan temukan kejutan kecil!</p>
-
-      <div class="game-box">
-        <h3 id="gameQuestion">
-          Pertanyaan belum dibuat oleh pemilik.
-        </h3>
-
-        <div id="gameOptions"></div>
-
-        <p id="gameFeedback" aria-live="polite"></p>
-      </div>
-    </section>
-
-    <!-- SECRET LETTERS -->
-    <section class="card" id="letters">
-      <div class="section-icon">💌</div>
-
-      <span class="small-heading">A MESSAGE JUST FOR YOU</span>
-
-      <h2>Secret Letters</h2>
-
-      <p>
-        Ada pesan kecil yang menunggumu.
-        Masukkan password surat yang diberikan kepadamu.
-      </p>
-
-      <div class="letter-input-area">
-        <input
-          id="letterPassword"
-          type="password"
-          placeholder="Masukkan password surat..."
-          autocomplete="off"
-        >
-
-        <button id="openLetterBtn">
-          Buka Surat 💌
-        </button>
-      </div>
-
-      <div id="letterResult" class="letter hidden"></div>
-    </section>
-
-    <!-- REMINDER -->
-    <section class="card" id="reminder">
-      <div class="section-icon">⭐</div>
-
-      <span class="small-heading">A LITTLE NOTE FOR YOUR HEART</span>
-
-      <h2>A Little Reminder</h2>
-
-      <p id="reminderText">
-        Reminder belum ditulis oleh pemilik.
-      </p>
-
-      <div class="card-decoration">❄ ✧ ❄</div>
-    </section>
-
-    <!-- PENUTUP -->
-    <section class="closing-message">
-      <div class="closing-star">✧</div>
-      <h2>Merry Christmas 🎄</h2>
-      <p>
-        May your days be filled with warmth, love,
-        little surprises, and beautiful memories.
-      </p>
-      <div class="closing-star">✨</div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div>🎄 ✨ ❄ ✨ 🎄</div>
-    <p>Made with love · A Little Christmas Sanctuary</p>
-    <small>May this little place bring you happiness.</small>
-  </footer>
-
-</div>
-
-
-<!-- =====================================
-     OWNER ACCESS
-===================================== -->
-
-<div class="owner-access" id="ownerAccess">
-  <button id="showOwnerLogin" class="secondary">
-    🔐 Owner Access
-  </button>
-</div>
-
-
-<!-- =====================================
-     OWNER LOGIN
-===================================== -->
-
-<section class="card hidden account-panel" id="ownerLogin">
-
-  <div class="section-icon">🔐</div>
-
-  <span class="small-heading">SPECIAL ACCESS</span>
-
-  <h2>Owner Login</h2>
-
-  <p>Masuk menggunakan akun khusus pemilik website.</p>
-
-  <form id="loginForm">
-
-    <label>Email</label>
-
-    <input
-      id="ownerEmail"
-      type="email"
-      placeholder="Email pemilik"
-      autocomplete="username"
-      required
-    >
-
-    <label>Password</label>
-
-    <input
-      id="ownerPassword"
-      type="password"
-      placeholder="Password akun"
-      autocomplete="current-password"
-      required
-    >
-
-    <button type="submit" class="full-button">
-      Login Owner
+  <!-- OWNER ENTRY -->
+  <div class="owner-access" id="ownerAccess">
+    <button id="showOwnerLogin" class="secondary" type="button">
+      🔐 Owner Access
     </button>
+  </div>
 
-  </form>
+  <!-- OWNER LOGIN -->
+  <section class="card hidden account-panel" id="ownerLogin">
+    <div class="section-icon">🔐</div>
+    <span class="small-heading">SPECIAL ACCESS</span>
+    <h2>Owner Login</h2>
+    <p>Masuk menggunakan akun khusus pemilik website.</p>
 
-  <p id="loginMessage" role="status"></p>
+    <form id="loginForm">
+      <label for="ownerEmail">Email</label>
+      <input id="ownerEmail" type="email"
+        placeholder="Email pemilik" autocomplete="username" required>
 
-  <button id="backToVisitor" class="secondary">
-    ← Kembali ke Website
-  </button>
+      <label for="ownerPassword">Password</label>
+      <input id="ownerPassword" type="password"
+        placeholder="Password akun" autocomplete="current-password" required>
 
-</section>
+      <button type="submit" class="full-button">Login Owner</button>
+    </form>
 
+    <p id="loginMessage" class="status-text" role="status"></p>
+    <button id="backToVisitor" class="secondary" type="button">
+      ← Kembali ke Website
+    </button>
+  </section>
 
-<!-- =====================================
-     OWNER CONTROL PANEL
-===================================== -->
-
-<section class="card hidden account-panel" id="ownerPanel">
-
-  <div class="panel-heading">
-
-    <div>
-      <span class="small-heading">PRIVATE DASHBOARD</span>
-      <h2>🎀 Owner Control Panel</h2>
-      <p>Welcome, Website Owner!</p>
+  <!-- OWNER DASHBOARD -->
+  <section class="card hidden account-panel" id="ownerPanel">
+    <div class="panel-heading">
+      <div>
+        <span class="small-heading">PRIVATE DASHBOARD</span>
+        <h2>🎀 Owner Control Panel</h2>
+        <p>Kelola pertanyaan, Secret Letters, dan tampilan website.</p>
+      </div>
+      <button id="logoutBtn" class="danger" type="button">Logout</button>
     </div>
 
-    <button id="logoutBtn" class="danger">
-      Logout
+    <hr>
+
+    <h3>⚙️ Pengaturan Website</h3>
+    <label for="editTitle">Judul Website</label>
+    <input id="editTitle" placeholder="Judul website">
+
+    <label for="editDescription">Deskripsi Website</label>
+    <textarea id="editDescription" placeholder="Deskripsi website"></textarea>
+
+    <label for="editWelcome">Teks Sambutan</label>
+    <textarea id="editWelcome" placeholder="Teks sambutan"></textarea>
+
+    <label for="editPhoto">Foto Utama</label>
+    <input id="editPhoto" type="file" accept="image/*">
+    <p class="field-note">Pilih JPG, PNG atau WEBP. Maksimal 5 MB.</p>
+
+    <label for="editReminder">Reminder Natal</label>
+    <textarea id="editReminder" placeholder="Tulis reminder Natal"></textarea>
+
+    <button id="saveSettingsBtn" class="full-button" type="button">
+      💾 Simpan Pengaturan
     </button>
+    <p id="ownerMessage" class="status-text" role="status"></p>
 
-  </div>
+    <hr>
 
-  <hr>
+    <h3>🎁 Kelola Banyak Pertanyaan</h3>
+    <p class="muted">
+      Setiap pertanyaan disimpan terpisah. Pengunjung hanya menerima
+      pertanyaan dan pilihan; kunci jawaban tidak dikirim ke browser mereka.
+    </p>
 
-  <!-- WEBSITE SETTINGS -->
+    <input id="editingQuestionId" type="hidden">
 
-  <h3>⚙️ Pengaturan Website</h3>
+    <label for="questionPrompt">Pertanyaan</label>
+    <textarea id="questionPrompt"
+      placeholder="Contoh: Apa warna utama dekorasi Natal?"></textarea>
 
-  <label>Judul Website</label>
+    <label for="questionOptions">Pilihan jawaban (satu pilihan per baris)</label>
+    <textarea id="questionOptions"
+      placeholder="Merah&#10;Hijau&#10;Biru&#10;Kuning"></textarea>
 
-  <input
-    id="editTitle"
-    placeholder="Masukkan judul website"
-  >
+    <label for="questionCorrectAnswer">Jawaban benar (hanya Owner)</label>
+    <input id="questionCorrectAnswer" placeholder="Ketik jawaban yang benar">
 
-  <label>Deskripsi Website</label>
+    <label class="checkbox-label">
+      <input id="questionActive" type="checkbox" checked>
+      Tampilkan pertanyaan kepada pengunjung
+    </label>
 
-  <textarea
-    id="editDescription"
-    placeholder="Masukkan deskripsi website"
-  ></textarea>
+    <div class="button-row">
+      <button id="saveQuestionBtn" type="button">＋ Simpan Pertanyaan</button>
+      <button id="cancelQuestionEditBtn" class="secondary" type="button">
+        Batal Edit
+      </button>
+    </div>
 
-  <label>Teks Sambutan</label>
+    <p id="questionMessage" class="status-text" role="status"></p>
+    <h3>📋 Daftar Pertanyaan Owner</h3>
+    <div id="ownerQuestionList" class="owner-list">Belum ada pertanyaan.</div>
 
-  <textarea
-    id="editWelcome"
-    placeholder="Masukkan teks sambutan"
-  ></textarea>
+    <hr>
 
-  <label>Foto Utama</label>
+    <h3>💌 Kelola Secret Letters</h3>
+    <input id="editingLetterId" type="hidden">
 
-  <input
-    id="editPhoto"
-    type="file"
-    accept="image/*"
-  >
+    <label for="newLetterPassword">Password Surat</label>
+    <input id="newLetterPassword" type="password"
+      placeholder="Buat password yang kuat" autocomplete="new-password">
+    <p class="field-note">
+      Saat mengedit surat, kosongkan password jika ingin mempertahankan password lama.
+    </p>
 
-  <p class="field-note">
-    Format gambar: JPG, JPEG, PNG atau WEBP. Maksimal 5 MB.
-  </p>
+    <label for="newLetterTitle">Judul Surat</label>
+    <input id="newLetterTitle" placeholder="Judul surat">
 
-  <hr>
+    <label for="newLetterSubtitle">Subjudul Surat</label>
+    <input id="newLetterSubtitle" placeholder="Subjudul surat">
 
-  <!-- GAME SETTINGS -->
+    <label for="newLetterBody">Isi Surat</label>
+    <textarea id="newLetterBody" rows="7"
+      placeholder="Tulis isi surat di sini"></textarea>
 
-  <h3>🎁 Pengaturan Mini Game</h3>
+    <div class="button-row">
+      <button id="saveLetterBtn" type="button">＋ Simpan Surat</button>
+      <button id="cancelEditBtn" class="secondary" type="button">
+        Batal Edit
+      </button>
+    </div>
 
-  <label>Pertanyaan</label>
-
-  <textarea
-    id="editQuestion"
-    placeholder="Masukkan pertanyaan"
-  ></textarea>
-
-  <label>Jawaban Benar</label>
-
-  <input
-    id="editCorrectAnswer"
-    placeholder="Masukkan jawaban benar"
-  >
-
-  <label>Opsi Jawaban (satu pilihan per baris)</label>
-
-  <textarea
-    id="editOptions"
-    placeholder="Pilihan pertama&#10;Pilihan kedua&#10;Pilihan ketiga"
-  ></textarea>
-
-  <hr>
-
-  <!-- REMINDER SETTINGS -->
-
-  <h3>⭐ Pengaturan Reminder</h3>
-
-  <label>Reminder Natal</label>
-
-  <textarea
-    id="editReminder"
-    placeholder="Tulis reminder Natal"
-  ></textarea>
-
-  <button id="saveSettingsBtn" class="full-button">
-    💾 Simpan Pengaturan
-  </button>
-
-  <p id="ownerMessage" role="status"></p>
-
-  <hr>
-
-  <!-- LETTER MANAGEMENT -->
-
-  <h3>💌 Kelola Secret Letters</h3>
-
-  <input type="hidden" id="editingLetterId">
-
-  <label>Password Surat</label>
-
-  <input
-    id="newLetterPassword"
-    placeholder="Buat password surat"
-  >
-
-  <label>Judul Surat</label>
-
-  <input
-    id="newLetterTitle"
-    placeholder="Judul surat"
-  >
-
-  <label>Subjudul Surat</label>
-
-  <input
-    id="newLetterSubtitle"
-    placeholder="Subjudul surat"
-  >
-
-  <label>Isi Surat</label>
-
-  <textarea
-    id="newLetterBody"
-    rows="7"
-    placeholder="Tulis isi surat di sini"
-  ></textarea>
-
-  <div class="button-row">
-
-    <button id="saveLetterBtn">
-      ＋ Simpan Surat
-    </button>
-
-    <button id="cancelEditBtn" class="secondary">
-      Batal Edit
-    </button>
-
-  </div>
-
-  <h3>📜 Daftar Surat</h3>
-
-  <div id="letterList">
-    Belum ada surat yang dibuat.
-  </div>
-
-</section>
-
-
-<!-- =====================================
-     FIREBASE + JAVASCRIPT
-===================================== -->
+    <p id="letterOwnerMessage" class="status-text" role="status"></p>
+    <h3>📜 Daftar Secret Letters</h3>
+    <div id="letterList" class="owner-list">Belum ada surat.</div>
+  </section>
 
 <script type="module">
+  // ==========================================
+  // FIREBASE SDK
+  // ==========================================
 
-// =====================================
-// 1. IMPORT FIREBASE
-// =====================================
+  import { initializeApp } from
+    "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
 
-import {
-  initializeApp
-} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics, isSupported } from
+    "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
 
-import {
-  getAnalytics,
-  isSupported
-} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  import {
+    getAuth, signInWithEmailAndPassword,
+    signOut, onAuthStateChanged
+  } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
 
-import {
-  getAuth,
-  signInWithEmailAndPassword,
-  signOut,
-  onAuthStateChanged
-} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+  import {
+    getFirestore, doc, getDoc, setDoc, collection,
+    getDocs, addDoc, updateDoc, deleteDoc, serverTimestamp
+  } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
 
-import {
-  getFirestore,
-  doc,
-  getDoc,
-  setDoc,
-  collection,
-  getDocs,
-  addDoc,
-  updateDoc,
-  deleteDoc,
-  query,
-  where,
-  serverTimestamp
-} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+  import {
+    getStorage, ref, uploadBytes, getDownloadURL
+  } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-storage.js";
 
-import {
-  getStorage,
-  ref,
-  uploadBytes,
-  getDownloadURL
-} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-storage.js";
+  import {
+    getFunctions, httpsCallable
+  } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-functions.js";
 
 
-// =====================================
-// 2. FIREBASE CONFIGURATION
-// =====================================
+  // ==========================================
+  // FIREBASE CONFIGURATION
+  // ==========================================
 
-const firebaseConfig = {
-  apiKey: "AIzaSyAnug8nfG5S5Z4vUoeJA1jStP4bX8f6o8w",
-  authDomain: "webnatal.firebaseapp.com",
-  projectId: "webnatal",
-  storageBucket: "webnatal.firebasestorage.app",
-  messagingSenderId: "575416284266",
-  appId: "1:575416284266:web:e6549a85b5f21050788613",
-  measurementId: "G-8Q6J9KKWC3"
-};
+  const firebaseConfig = {
+    apiKey: "AIzaSyAnug8nfG5S5Z4vUoeJA1jStP4bX8f6o8w",
+    authDomain: "webnatal.firebaseapp.com",
+    projectId: "webnatal",
+    storageBucket: "webnatal.firebasestorage.app",
+    messagingSenderId: "575416284266",
+    appId: "1:575416284266:web:e6549a85b5f21050788613",
+    measurementId: "G-8Q6J9KKWC3"
+  };
+
+  // UID Owner yang sudah kamu gunakan.
+  const ADMIN_UID = "J1T7wEke4Gh0EJyhUuReK7BwIGv2";
+  const FUNCTION_REGION = "asia-southeast1";
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+  const storage = getStorage(app);
+  const functions = getFunctions(app, FUNCTION_REGION);
+
+  const submitQuestionAnswer =
+    httpsCallable(functions, "submitQuestionAnswer");
+
+  const openSecretLetter =
+    httpsCallable(functions, "openSecretLetter");
+
+  const $ = (id) => document.getElementById(id);
+
+  let ownerQuestions = [];
+  let ownerLetters = [];
+  let visitorQuestions = [];
+
+  // Analytics bersifat opsional.
+  isSupported()
+    .then((supported) => {
+      if (supported) getAnalytics(app);
+    })
+    .catch((error) => console.info("Analytics dilewati:", error.message));
 
 
-// =====================================
-// 3. INITIALIZE FIREBASE
-// =====================================
+  // ==========================================
+  // HELPER
+  // ==========================================
 
-const app = initializeApp(firebaseConfig);
+  function showVisitor() {
+    $("visitorPage").classList.remove("hidden");
+    $("ownerAccess").classList.remove("hidden");
+    $("ownerLogin").classList.add("hidden");
+    $("ownerPanel").classList.add("hidden");
+  }
 
-const auth = getAuth(app);
+  function showLogin() {
+    $("visitorPage").classList.add("hidden");
+    $("ownerAccess").classList.add("hidden");
+    $("ownerLogin").classList.remove("hidden");
+    $("ownerPanel").classList.add("hidden");
+    $("ownerLogin").scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }
 
-const db = getFirestore(app);
+  function showDashboard() {
+    $("visitorPage").classList.add("hidden");
+    $("ownerAccess").classList.add("hidden");
+    $("ownerLogin").classList.add("hidden");
+    $("ownerPanel").classList.remove("hidden");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
 
-const storage = getStorage(app);
+  function setStatus(id, message, isError = false) {
+    const el = $(id);
+    el.textContent = message;
+    el.classList.toggle("error-text", isError);
+  }
+
+  function normalizeAnswer(value) {
+    return String(value ?? "").trim().toLocaleLowerCase("id-ID");
+  }
+
+  async function sha256(value) {
+    const data = new TextEncoder().encode(value.trim());
+    const digest = await crypto.subtle.digest("SHA-256", data);
+    return Array.from(new Uint8Array(digest))
+      .map((b) => b.toString(16).padStart(2, "0"))
+      .join("");
+  }
 
 
-// Analytics hanya tambahan, bukan syarat website berjalan.
-isSupported()
-  .then((supported) => {
-    if (supported) {
-      getAnalytics(app);
+  // ==========================================
+  // OWNER ACCESS & LOGIN
+  // ==========================================
+
+  $("showOwnerLogin").addEventListener("click", () => {
+    $("loginMessage").textContent = "";
+    showLogin();
+  });
+
+  $("backToVisitor").addEventListener("click", () => {
+    showVisitor();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  $("loginForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const button = $("loginForm").querySelector('button[type="submit"]');
+    button.disabled = true;
+    setStatus("loginMessage", "Sedang masuk...");
+
+    try {
+      const credential = await signInWithEmailAndPassword(
+        auth,
+        $("ownerEmail").value.trim(),
+        $("ownerPassword").value
+      );
+
+      if (credential.user.uid !== ADMIN_UID) {
+        await signOut(auth);
+        setStatus("loginMessage", "Akun ini bukan akun Owner.", true);
+      }
+    } catch (error) {
+      console.error("Login error:", error);
+      setStatus("loginMessage", "Login gagal: " + error.message, true);
+    } finally {
+      button.disabled = false;
     }
-  })
-  .catch((error) => {
-    console.warn("Analytics tidak tersedia:", error);
+  });
+
+  onAuthStateChanged(auth, async (user) => {
+    if (user && user.uid === ADMIN_UID) {
+      showDashboard();
+      await Promise.all([
+        loadSettings(),
+        loadOwnerQuestions(),
+        loadOwnerLetters()
+      ]);
+    } else {
+      if (user) await signOut(auth);
+      showVisitor();
+    }
+  });
+
+  $("logoutBtn").addEventListener("click", async () => {
+    try {
+      await signOut(auth);
+      showVisitor();
+    } catch (error) {
+      alert("Logout gagal: " + error.message);
+    }
   });
 
 
-// =====================================
-// 4. OWNER UID
-// =====================================
+  // ==========================================
+  // WEBSITE SETTINGS
+  // ==========================================
 
-// GANTI DENGAN UID OWNER DARI FIREBASE AUTH
+  async function loadSettings() {
+    try {
+      const snapshot = await getDoc(doc(db, "site", "settings"));
+      if (!snapshot.exists()) return;
 
-const OWNER_UID = "J1T7wEke4Gh0EJyhUuReK7BwIGv2";
+      const data = snapshot.data();
 
-const $ = (id) => document.getElementById(id);
+      $("siteTitle").textContent =
+        data.title || "A Little Christmas Sanctuary 🎄";
 
-let currentCorrectAnswer = "";
+      $("siteDescription").textContent =
+        data.description || "Welcome to our little Christmas sanctuary.";
 
+      $("welcomeText").textContent =
+        data.welcomeText || "Sebuah tempat kecil untuk berbagi kehangatan Natal.";
 
-// =====================================
-// 5. NAVIGASI HALAMAN
-// =====================================
+      $("reminderText").textContent =
+        data.reminder || "Reminder belum ditulis oleh pemilik.";
 
-function showVisitor() {
+      if (data.photoURL) {
+        $("mainPhoto").src = data.photoURL;
+        $("mainPhoto").classList.remove("hidden");
+        $("photoPlaceholder").classList.add("hidden");
+      } else {
+        $("mainPhoto").classList.add("hidden");
+        $("photoPlaceholder").classList.remove("hidden");
+      }
 
-  $("visitorPage").classList.remove("hidden");
+      $("editTitle").value = data.title || "";
+      $("editDescription").value = data.description || "";
+      $("editWelcome").value = data.welcomeText || "";
+      $("editReminder").value = data.reminder || "";
+    } catch (error) {
+      console.error("Gagal memuat pengaturan:", error);
+      setStatus("ownerMessage", "Gagal memuat pengaturan: " + error.message, true);
+    }
+  }
 
-  $("ownerAccess").classList.remove("hidden");
+  $("saveSettingsBtn").addEventListener("click", async () => {
+    const button = $("saveSettingsBtn");
+    button.disabled = true;
+    setStatus("ownerMessage", "Menyimpan pengaturan...");
 
-  $("ownerLogin").classList.add("hidden");
+    try {
+      const settings = {
+        title: $("editTitle").value.trim(),
+        description: $("editDescription").value.trim(),
+        welcomeText: $("editWelcome").value.trim(),
+        reminder: $("editReminder").value.trim(),
+        updatedAt: serverTimestamp()
+      };
 
-  $("ownerPanel").classList.add("hidden");
+      const file = $("editPhoto").files[0];
 
-}
+      if (file) {
+        if (!file.type.startsWith("image/")) {
+          throw new Error("File harus berupa gambar.");
+        }
+        if (file.size > 5 * 1024 * 1024) {
+          throw new Error("Ukuran foto maksimal 5 MB.");
+        }
 
+        const safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, "_");
+        const imageRef = ref(
+          storage,
+          `site-images/${Date.now()}-${safeName}`
+        );
 
-function showLogin() {
+        await uploadBytes(imageRef, file);
+        settings.photoURL = await getDownloadURL(imageRef);
+      }
 
-  $("visitorPage").classList.add("hidden");
+      await setDoc(doc(db, "site", "settings"), settings, { merge: true });
 
-  $("ownerAccess").classList.add("hidden");
-
-  $("ownerLogin").classList.remove("hidden");
-
-  $("ownerPanel").classList.add("hidden");
-
-  $("ownerLogin").scrollIntoView({
-    behavior: "smooth",
-    block: "start"
+      $("editPhoto").value = "";
+      await loadSettings();
+      setStatus("ownerMessage", "Pengaturan berhasil disimpan! 🎄");
+    } catch (error) {
+      console.error(error);
+      setStatus("ownerMessage", "Gagal menyimpan: " + error.message, true);
+    } finally {
+      button.disabled = false;
+    }
   });
 
-}
+
+  // ==========================================
+  // VISITOR QUESTIONS
+  // Pengunjung tidak menerima kunci jawaban.
+  // ==========================================
+
+  async function loadVisitorQuestions() {
+    const container = $("visitorQuestions");
+    container.replaceChildren();
+
+    try {
+      const snapshot = await getDocs(collection(db, "questions"));
+
+      visitorQuestions = snapshot.docs
+        .map((item) => ({ id: item.id, ...item.data() }))
+        .filter((item) => item.active === true)
+        .sort((a, b) =>
+          (a.createdAt?.seconds || 0) - (b.createdAt?.seconds || 0)
+        );
+
+      if (!visitorQuestions.length) {
+        container.textContent =
+          "Belum ada pertanyaan. Owner akan menambahkan pertanyaan baru.";
+        return;
+      }
+
+      visitorQuestions.forEach((question, index) => {
+        const card = document.createElement("article");
+        card.className = "visitor-question";
+
+        const heading = document.createElement("span");
+        heading.className = "question-number";
+        heading.textContent = `PERTANYAAN ${index + 1}`;
+
+        const prompt = document.createElement("h3");
+        prompt.textContent = question.prompt || "Pertanyaan";
+
+        const optionsBox = document.createElement("div");
+        optionsBox.className = "answer-options";
+
+        const feedback = document.createElement("p");
+        feedback.className = "answer-feedback";
+        feedback.setAttribute("aria-live", "polite");
+
+        const options = Array.isArray(question.options)
+          ? question.options
+          : [];
+
+        options.forEach((option) => {
+          const choice = document.createElement("button");
+          choice.type = "button";
+          choice.className = "answer-choice";
+          choice.textContent = option;
+
+          choice.addEventListener("click", async () => {
+            optionsBox.querySelectorAll("button").forEach((b) => {
+              b.disabled = true;
+            });
+
+            feedback.textContent = "Memeriksa jawaban...";
+
+            try {
+              const result = await submitQuestionAnswer({
+                questionId: question.id,
+                answer: option
+              });
+
+              if (result.data.correct) {
+                feedback.textContent =
+                  "🎉 Benar! Jawabanmu tepat. Bagus sekali!";
+                choice.classList.add("choice-correct");
+              } else {
+                feedback.textContent =
+                  "❄ Belum tepat. Coba pilihan lain!";
+                choice.classList.add("choice-wrong");
+
+                optionsBox.querySelectorAll("button").forEach((b) => {
+                  b.disabled = false;
+                });
+
+                choice.disabled = true;
+              }
+            } catch (error) {
+              console.error("Gagal memeriksa jawaban:", error);
+              feedback.textContent =
+                "Tidak dapat memeriksa jawaban. Coba lagi.";
+
+              optionsBox.querySelectorAll("button").forEach((b) => {
+                b.disabled = false;
+              });
+            }
+          });
+
+          optionsBox.appendChild(choice);
+        });
+
+        card.append(heading, prompt, optionsBox, feedback);
+        container.appendChild(card);
+      });
+    } catch (error) {
+      console.error("Gagal memuat pertanyaan:", error);
+      container.textContent =
+        "Pertanyaan belum dapat dimuat. Coba muat ulang halaman.";
+    }
+  }
 
 
-function showDashboard() {
+  // ==========================================
+  // OWNER QUESTIONS: CREATE / READ / UPDATE
+  // ==========================================
 
-  $("visitorPage").classList.add("hidden");
+  async function loadOwnerQuestions() {
+    const container = $("ownerQuestionList");
+    container.replaceChildren();
 
-  $("ownerAccess").classList.add("hidden");
+    try {
+      const snapshot = await getDocs(collection(db, "questions"));
+      ownerQuestions = snapshot.docs.map((item) => ({
+        id: item.id,
+        ...item.data()
+      }));
 
-  $("ownerLogin").classList.add("hidden");
+      if (!ownerQuestions.length) {
+        container.textContent = "Belum ada pertanyaan yang dibuat.";
+        return;
+      }
 
-  $("ownerPanel").classList.remove("hidden");
+      ownerQuestions.forEach((question, index) => {
+        const card = document.createElement("div");
+        card.className = "owner-item";
 
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
+        const title = document.createElement("strong");
+        title.textContent =
+          `${index + 1}. ${question.prompt || "Tanpa pertanyaan"}`;
+
+        const state = document.createElement("span");
+        state.className = question.active
+          ? "item-state active"
+          : "item-state inactive";
+
+        state.textContent = question.active
+          ? "Ditampilkan"
+          : "Disembunyikan";
+
+        const edit = document.createElement("button");
+        edit.type = "button";
+        edit.textContent = "Edit";
+        edit.addEventListener("click", () => editQuestion(question));
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "danger";
+        remove.textContent = "Hapus";
+        remove.addEventListener("click", () => deleteQuestion(question.id));
+
+        card.append(title, state, edit, remove);
+        container.appendChild(card);
+      });
+    } catch (error) {
+      console.error(error);
+      container.textContent =
+        "Gagal memuat pertanyaan Owner: " + error.message;
+    }
+  }
+
+  function clearQuestionForm() {
+    $("editingQuestionId").value = "";
+    $("questionPrompt").value = "";
+    $("questionOptions").value = "";
+    $("questionCorrectAnswer").value = "";
+    $("questionActive").checked = true;
+    $("saveQuestionBtn").textContent = "＋ Simpan Pertanyaan";
+  }
+
+  async function editQuestion(question) {
+    try {
+      const answerSnapshot = await getDoc(
+        doc(db, "questionAnswers", question.id)
+      );
+
+      if (!answerSnapshot.exists()) {
+        throw new Error("Kunci jawaban untuk pertanyaan ini tidak ditemukan.");
+      }
+
+      $("editingQuestionId").value = question.id;
+      $("questionPrompt").value = question.prompt || "";
+      $("questionOptions").value = (question.options || []).join("\n");
+      $("questionCorrectAnswer").value =
+        answerSnapshot.data().correctAnswer || "";
+      $("questionActive").checked = question.active === true;
+      $("saveQuestionBtn").textContent = "💾 Update Pertanyaan";
+
+      $("questionPrompt").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    } catch (error) {
+      setStatus("questionMessage", "Gagal membuka pertanyaan: " + error.message, true);
+    }
+  }
+
+  $("saveQuestionBtn").addEventListener("click", async () => {
+    const id = $("editingQuestionId").value;
+    const prompt = $("questionPrompt").value.trim();
+
+    const options = $("questionOptions").value
+      .split("\n")
+      .map((v) => v.trim())
+      .filter(Boolean);
+
+    const correctAnswer = $("questionCorrectAnswer").value.trim();
+
+    if (!prompt || options.length < 2 || !correctAnswer) {
+      setStatus(
+        "questionMessage",
+        "Isi pertanyaan, minimal dua pilihan, dan jawaban benar.",
+        true
+      );
+      return;
+    }
+
+    if (!options.some((option) =>
+      normalizeAnswer(option) === normalizeAnswer(correctAnswer)
+    )) {
+      setStatus(
+        "questionMessage",
+        "Jawaban benar harus sama dengan salah satu pilihan.",
+        true
+      );
+      return;
+    }
+
+    const button = $("saveQuestionBtn");
+    button.disabled = true;
+
+    try {
+      const questionRef = id
+        ? doc(db, "questions", id)
+        : doc(collection(db, "questions"));
+
+      const questionData = {
+        prompt,
+        options,
+        active: $("questionActive").checked,
+        updatedAt: serverTimestamp()
+      };
+
+      if (!id) questionData.createdAt = serverTimestamp();
+
+      await setDoc(questionRef, questionData, { merge: true });
+
+      await setDoc(
+        doc(db, "questionAnswers", questionRef.id),
+        {
+          correctAnswer,
+          updatedAt: serverTimestamp()
+        },
+        { merge: true }
+      );
+
+      clearQuestionForm();
+
+      await Promise.all([
+        loadOwnerQuestions(),
+        loadVisitorQuestions()
+      ]);
+
+      setStatus("questionMessage", "Pertanyaan berhasil disimpan! 🎁");
+    } catch (error) {
+      console.error(error);
+      setStatus("questionMessage", "Gagal menyimpan pertanyaan: " + error.message, true);
+    } finally {
+      button.disabled = false;
+    }
   });
 
-}
+  $("cancelQuestionEditBtn").addEventListener("click", clearQuestionForm);
+
+  async function deleteQuestion(id) {
+    if (!confirm("Hapus pertanyaan ini?")) return;
+
+    try {
+      await deleteDoc(doc(db, "questions", id));
+      await deleteDoc(doc(db, "questionAnswers", id));
+
+      await Promise.all([
+        loadOwnerQuestions(),
+        loadVisitorQuestions()
+      ]);
+
+      setStatus("questionMessage", "Pertanyaan berhasil dihapus.");
+    } catch (error) {
+      setStatus("questionMessage", "Gagal menghapus: " + error.message, true);
+    }
+  }
 
 
-// =====================================
-// 6. OWNER ACCESS BUTTON
-// =====================================
+  // ==========================================
+  // OWNER SECRET LETTERS
+  // Dokumen hanya boleh dibaca Owner.
+  // ==========================================
 
-$("showOwnerLogin").addEventListener("click", () => {
+  async function loadOwnerLetters() {
+    const container = $("letterList");
+    container.replaceChildren();
 
-  $("loginMessage").textContent = "";
+    try {
+      const snapshot = await getDocs(collection(db, "letters"));
 
-  showLogin();
+      ownerLetters = snapshot.docs.map((item) => ({
+        id: item.id,
+        ...item.data()
+      }));
 
-});
+      if (!ownerLetters.length) {
+        container.textContent = "Belum ada Secret Letter.";
+        return;
+      }
+
+      ownerLetters.forEach((letter) => {
+        const card = document.createElement("div");
+        card.className = "owner-item";
+
+        const title = document.createElement("strong");
+        title.textContent = letter.title || "Tanpa judul";
+
+        const edit = document.createElement("button");
+        edit.type = "button";
+        edit.textContent = "Edit";
+        edit.addEventListener("click", () => editLetter(letter));
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "danger";
+        remove.textContent = "Hapus";
+        remove.addEventListener("click", () => deleteLetter(letter.id));
+
+        card.append(title, edit, remove);
+        container.appendChild(card);
+      });
+    } catch (error) {
+      console.error(error);
+      container.textContent =
+        "Gagal memuat Secret Letters: " + error.message;
+    }
+  }
+
+  function clearLetterForm() {
+    $("editingLetterId").value = "";
+    $("newLetterPassword").value = "";
+    $("newLetterTitle").value = "";
+    $("newLetterSubtitle").value = "";
+    $("newLetterBody").value = "";
+    $("newLetterPassword").placeholder = "Buat password yang kuat";
+    $("saveLetterBtn").textContent = "＋ Simpan Surat";
+  }
+
+  function editLetter(letter) {
+    $("editingLetterId").value = letter.id;
+    $("newLetterPassword").value = "";
+    $("newLetterPassword").placeholder =
+      "Kosongkan untuk mempertahankan password lama";
+    $("newLetterTitle").value = letter.title || "";
+    $("newLetterSubtitle").value = letter.subtitle || "";
+    $("newLetterBody").value = letter.body || "";
+    $("saveLetterBtn").textContent = "💾 Update Surat";
+
+    $("newLetterTitle").scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }
+
+  $("saveLetterBtn").addEventListener("click", async () => {
+    const id = $("editingLetterId").value;
+    const password = $("newLetterPassword").value.trim();
+    const title = $("newLetterTitle").value.trim();
+    const subtitle = $("newLetterSubtitle").value.trim();
+    const body = $("newLetterBody").value.trim();
+
+    if (!title || !body || (!id && password.length < 8)) {
+      setStatus(
+        "letterOwnerMessage",
+        "Isi judul dan isi surat. Password baru minimal 8 karakter.",
+        true
+      );
+      return;
+    }
+
+    if (password && password.length < 8) {
+      setStatus("letterOwnerMessage", "Password surat minimal 8 karakter.", true);
+      return;
+    }
+
+    const button = $("saveLetterBtn");
+    button.disabled = true;
+
+    try {
+      const data = {
+        title,
+        subtitle,
+        body,
+        updatedAt: serverTimestamp()
+      };
+
+      if (password) data.passwordHash = await sha256(password);
+
+      if (id) {
+        await updateDoc(doc(db, "letters", id), data);
+      } else {
+        data.createdAt = serverTimestamp();
+        await addDoc(collection(db, "letters"), data);
+      }
+
+      clearLetterForm();
+      await loadOwnerLetters();
+      setStatus("letterOwnerMessage", "Secret Letter berhasil disimpan! 💌");
+    } catch (error) {
+      console.error(error);
+      setStatus("letterOwnerMessage", "Gagal menyimpan surat: " + error.message, true);
+    } finally {
+      button.disabled = false;
+    }
+  });
+
+  $("cancelEditBtn").addEventListener("click", clearLetterForm);
+
+  async function deleteLetter(id) {
+    if (!confirm("Yakin ingin menghapus Secret Letter ini?")) return;
+
+    try {
+      await deleteDoc(doc(db, "letters", id));
+      await loadOwnerLetters();
+      setStatus("letterOwnerMessage", "Secret Letter berhasil dihapus.");
+    } catch (error) {
+      setStatus("letterOwnerMessage", "Gagal menghapus surat: " + error.message, true);
+    }
+  }
 
 
-$("backToVisitor").addEventListener("click", () => {
+  // ==========================================
+  // VISITOR OPEN SECRET LETTER
+  // Password diperiksa oleh Cloud Function.
+  // ==========================================
+
+  $("openLetterBtn").addEventListener("click", async () => {
+    const password = $("letterPassword").value.trim();
+    const button = $("openLetterBtn");
+    const result = $("letterResult");
+
+    if (!password) {
+      setStatus("letterStatus", "Masukkan password surat terlebih dahulu.", true);
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = "Membuka surat...";
+    result.classList.add("hidden");
+    result.replaceChildren();
+    setStatus("letterStatus", "Memeriksa password...");
+
+    try {
+      const response = await openSecretLetter({ password });
+      const letter = response.data;
+
+      const title = document.createElement("h3");
+      title.textContent = letter.title || "";
+
+      const subtitle = document.createElement("h4");
+      subtitle.textContent = letter.subtitle || "";
+
+      const body = document.createElement("p");
+      body.textContent = letter.body || "";
+
+      result.append(title, subtitle, body);
+      result.classList.remove("hidden");
+
+      setStatus("letterStatus", "Surat berhasil dibuka. 💌");
+
+      result.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+      });
+    } catch (error) {
+      console.error(error);
+
+      setStatus(
+        "letterStatus",
+        error.code === "functions/not-found"
+          ? "Password salah atau surat tidak ditemukan."
+          : "Surat belum bisa dibuka. Periksa koneksi atau deployment Cloud Functions.",
+        true
+      );
+    } finally {
+      button.disabled = false;
+      button.textContent = "Buka Surat 💌";
+    }
+  });
+
+
+  // ==========================================
+  // CHRISTMAS SNOW ANIMATION
+  // ==========================================
+
+  function initChristmasSnow() {
+    const canvas = $("snowCanvas");
+    const ctx = canvas?.getContext("2d");
+
+    if (!ctx ||
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+
+    let width = 0;
+    let height = 0;
+    let flakes = [];
+    let frame = null;
+
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      width = window.innerWidth;
+      height = window.innerHeight;
+
+      canvas.width = width * dpr;
+      canvas.height = height * dpr;
+
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const count = Math.min(115, Math.max(35, Math.floor(width / 10)));
+
+      flakes = Array.from({ length: count }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: Math.random() * 2 + .7,
+        speed: Math.random() * 1.2 + .4,
+        drift: Math.random() * .5 - .25,
+        phase: Math.random() * 6.28,
+        opacity: Math.random() * .5 + .35
+      }));
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, width, height);
+
+      for (const flake of flakes) {
+        flake.y += flake.speed;
+        flake.phase += .015;
+        flake.x += flake.drift + Math.sin(flake.phase) * .28;
+
+        if (flake.y > height + 5) {
+          flake.y = -5;
+          flake.x = Math.random() * width;
+        }
+
+        if (flake.x > width + 5) flake.x = -5;
+        if (flake.x < -5) flake.x = width + 5;
+
+        ctx.beginPath();
+        ctx.arc(flake.x, flake.y, flake.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255,255,255,${flake.opacity})`;
+        ctx.shadowColor = "#fff";
+        ctx.shadowBlur = 5;
+        ctx.fill();
+      }
+
+      ctx.shadowBlur = 0;
+      frame = requestAnimationFrame(animate);
+    }
+
+    function visibility() {
+      if (document.hidden && frame !== null) {
+        cancelAnimationFrame(frame);
+        frame = null;
+      } else if (!document.hidden && frame === null) {
+        animate();
+      }
+    }
+
+    resize();
+    window.addEventListener("resize", resize);
+    document.addEventListener("visibilitychange", visibility);
+    animate();
+  }
+
+
+  // ==========================================
+  // START WEBSITE
+  // ==========================================
 
   showVisitor();
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
-
-});
-
-
-// =====================================
-// 7. OWNER LOGIN
-// =====================================
-
-$("loginForm").addEventListener("submit", async (event) => {
-
-  event.preventDefault();
-
-  const email = $("ownerEmail").value.trim();
-
-  const password = $("ownerPassword").value;
-
-  const button = $("loginForm").querySelector(
-    'button[type="submit"]'
-  );
-
-  button.disabled = true;
-
-  $("loginMessage").textContent = "Sedang masuk...";
-
-  try {
-
-   if (OWNER_UID === "MASUKKAN_UID_OWNER") {
-        throw new Error("UID Owner belum dimasukkan.")
-    }
-
-    const result = await signInWithEmailAndPassword(
-      auth,
-      email,
-      password
-    );
-
-    if (result.user.uid !== OWNER_UID) {
-
-      await signOut(auth);
-
-      $("loginMessage").textContent =
-        "Akun ini bukan akun Owner.";
-
-      return;
-
-    }
-
-    $("loginMessage").textContent =
-      "Login berhasil!";
-
-  } catch (error) {
-
-    console.error("Login error:", error);
-
-    $("loginMessage").textContent =
-      "Login gagal: " + error.message;
-
-  } finally {
-
-    button.disabled = false;
-
-  }
-
-});
-
-
-// =====================================
-// 8. AUTHENTICATION CHECK
-// =====================================
-
-onAuthStateChanged(auth, async (user) => {
-
-  if (
-    user &&
-    OWNER_UID !== "MASUKAN_UID_OWNER" &&
-    user.uid === OWNER_UID
-  ) {
-
-    showDashboard();
-
-    await loadSettings();
-
-    await loadLetters();
-
-  } else {
-
-    if (user) {
-      await signOut(auth);
-    }
-
-    showVisitor();
-
-  }
-
-});
-
-
-// =====================================
-// 9. LOGOUT
-// =====================================
-
-$("logoutBtn").addEventListener("click", async () => {
-
-  try {
-
-    await signOut(auth);
-
-    clearLetterForm();
-
-    showVisitor();
-
-  } catch (error) {
-
-    console.error(error);
-
-    alert("Logout gagal: " + error.message);
-
-  }
-
-});
-
-
-// =====================================
-// 10. LOAD WEBSITE SETTINGS
-// =====================================
-
-async function loadSettings() {
-
-  try {
-
-    const snapshot = await getDoc(
-      doc(db, "site", "settings")
-    );
-
-    if (!snapshot.exists()) {
-
-      $("gameQuestion").textContent =
-        "Pertanyaan belum dibuat oleh pemilik.";
-
-      return;
-
-    }
-
-    const data = snapshot.data();
-
-
-    // KONTEN PENGUNJUNG
-
-    $("siteTitle").textContent =
-      data.title || "A Little Christmas Sanctuary 🎄";
-
-    $("siteDescription").textContent =
-      data.description || "Welcome to our little Christmas sanctuary.";
-
-    $("welcomeText").textContent =
-      data.welcomeText ||
-      "Sebuah tempat kecil untuk berbagi kehangatan Natal.";
-
-    $("reminderText").textContent =
-      data.reminder || "Reminder belum ditulis oleh pemilik.";
-
-
-    // FOTO UTAMA
-
-    if (data.photoURL) {
-
-      $("mainPhoto").src = data.photoURL;
-
-      $("mainPhoto").classList.remove("hidden");
-
-      $("photoPlaceholder").classList.add("hidden");
-
-    } else {
-
-      $("mainPhoto").classList.add("hidden");
-
-      $("photoPlaceholder").classList.remove("hidden");
-
-    }
-
-
-    // MINI GAME
-
-    $("gameQuestion").textContent =
-      data.gameQuestion || "Pertanyaan belum dibuat oleh pemilik.";
-
-    currentCorrectAnswer =
-      data.correctAnswer || "";
-
-    renderGameOptions(data.options || []);
-
-
-    // FORM OWNER
-
-    $("editTitle").value = data.title || "";
-
-    $("editDescription").value = data.description || "";
-
-    $("editWelcome").value = data.welcomeText || "";
-
-    $("editReminder").value = data.reminder || "";
-
-    $("editQuestion").value = data.gameQuestion || "";
-
-    $("editCorrectAnswer").value =
-      data.correctAnswer || "";
-
-    $("editOptions").value =
-      (data.options || []).join("\n");
-
-
-  } catch (error) {
-
-    console.error("Gagal memuat pengaturan:", error);
-
-    $("ownerMessage").textContent =
-      "Gagal memuat data: " + error.message;
-
-  }
-
-}
-
-
-// =====================================
-// 11. MINI GAME
-// =====================================
-
-function renderGameOptions(options) {
-
-  const container = $("gameOptions");
-
-  container.replaceChildren();
-
-  $("gameFeedback").textContent = "";
-
-  options.forEach((option) => {
-
-    const button = document.createElement("button");
-
-    button.type = "button";
-
-    button.textContent = option;
-
-    button.addEventListener("click", () => {
-
-      if (!currentCorrectAnswer) {
-
-        $("gameFeedback").textContent =
-          "Mini game belum diatur oleh pemilik.";
-
-        return;
-
-      }
-
-      if (
-        option.trim().toLowerCase() ===
-        currentCorrectAnswer.trim().toLowerCase()
-      ) {
-
-        $("gameFeedback").textContent =
-          "🎉 Benar! Selamat, jawaban kamu tepat!";
-
-        button.classList.add("correct-answer");
-
-      } else {
-
-        $("gameFeedback").textContent =
-          "🎄 Belum tepat. Coba lagi!";
-
-      }
-
-    });
-
-    container.appendChild(button);
-
-  });
-
-}
-
-
-// =====================================
-// 12. SAVE WEBSITE SETTINGS
-// =====================================
-
-$("saveSettingsBtn").addEventListener("click", async () => {
-
-  const button = $("saveSettingsBtn");
-
-  try {
-
-    button.disabled = true;
-
-    $("ownerMessage").textContent =
-      "Sedang menyimpan pengaturan...";
-
-
-    let photoURL = "";
-
-    const file = $("editPhoto").files[0];
-
-
-    // UPLOAD FOTO
-
-    if (file) {
-
-      if (!file.type.startsWith("image/")) {
-        throw new Error("File harus berupa gambar.");
-      }
-
-      if (file.size > 5 * 1024 * 1024) {
-        throw new Error("Ukuran gambar maksimal 5 MB.");
-      }
-
-      const safeName = file.name.replace(
-        /[^a-zA-Z0-9._-]/g,
-        "_"
-      );
-
-      const imageRef = ref(
-        storage,
-        "site-images/" + Date.now() + "-" + safeName
-      );
-
-      await uploadBytes(imageRef, file);
-
-      photoURL = await getDownloadURL(imageRef);
-
-    }
-
-
-    // OPSI GAME
-
-    const options = $("editOptions").value
-      .split("\n")
-      .map(item => item.trim())
-      .filter(item => item !== "");
-
-
-    // DATA WEBSITE
-
-    const settings = {
-
-      title: $("editTitle").value.trim(),
-
-      description: $("editDescription").value.trim(),
-
-      welcomeText: $("editWelcome").value.trim(),
-
-      reminder: $("editReminder").value.trim(),
-
-      gameQuestion: $("editQuestion").value.trim(),
-
-      correctAnswer: $("editCorrectAnswer").value.trim(),
-
-      options: options,
-
-      updatedAt: serverTimestamp()
-
-    };
-
-
-    if (photoURL) {
-      settings.photoURL = photoURL;
-    }
-
-
-    await setDoc(
-      doc(db, "site", "settings"),
-      settings,
-      { merge: true }
-    );
-
-
-    $("ownerMessage").textContent =
-      "🎄 Pengaturan berhasil disimpan!";
-
-    $("editPhoto").value = "";
-
-    await loadSettings();
-
-
-  } catch (error) {
-
-    console.error("Save settings error:", error);
-
-    $("ownerMessage").textContent =
-      "Gagal menyimpan: " + error.message;
-
-  } finally {
-
-    button.disabled = false;
-
-  }
-
-});
-
-
-// =====================================
-// 13. LOAD SECRET LETTERS
-// =====================================
-
-async function loadLetters() {
-
-  const container = $("letterList");
-
-  container.replaceChildren();
-
-  try {
-
-    const snapshot = await getDocs(
-      collection(db, "letters")
-    );
-
-    if (snapshot.empty) {
-
-      container.textContent =
-        "Belum ada surat yang dibuat.";
-
-      return;
-
-    }
-
-
-    snapshot.forEach((item) => {
-
-      const letter = item.data();
-
-      const card = document.createElement("div");
-
-      card.className = "letter-item";
-
-
-      const title = document.createElement("h4");
-
-      title.textContent = letter.title || "Tanpa judul";
-
-
-      const editButton = document.createElement("button");
-
-      editButton.type = "button";
-
-      editButton.textContent = "✏️ Edit";
-
-      editButton.addEventListener("click", () => {
-
-        editLetter(item.id, letter);
-
-      });
-
-
-      const deleteButton = document.createElement("button");
-
-      deleteButton.type = "button";
-
-      deleteButton.textContent = "🗑 Hapus";
-
-      deleteButton.className = "danger";
-
-      deleteButton.addEventListener("click", () => {
-
-        deleteLetter(item.id);
-
-      });
-
-
-      card.append(title, editButton, deleteButton);
-
-      container.appendChild(card);
-
-    });
-
-
-  } catch (error) {
-
-    console.error("Gagal memuat surat:", error);
-
-    container.textContent =
-      "Gagal memuat daftar surat.";
-
-  }
-
-}
-
-
-// =====================================
-// 14. ADD / UPDATE SECRET LETTER
-// =====================================
-
-$("saveLetterBtn").addEventListener("click", async () => {
-
-  const id = $("editingLetterId").value;
-
-  const password = $("newLetterPassword").value.trim();
-
-  const title = $("newLetterTitle").value.trim();
-
-  const subtitle = $("newLetterSubtitle").value.trim();
-
-  const body = $("newLetterBody").value.trim();
-
-
-  if (!password || !title || !body) {
-
-    alert("Password, judul, dan isi surat wajib diisi!");
-
-    return;
-
-  }
-
-
-  const button = $("saveLetterBtn");
-
-  try {
-
-    button.disabled = true;
-
-
-    const letterData = {
-
-      password,
-
-      title,
-
-      subtitle,
-
-      body,
-
-      updatedAt: serverTimestamp()
-
-    };
-
-
-    if (id) {
-
-      await updateDoc(
-        doc(db, "letters", id),
-        letterData
-      );
-
-    } else {
-
-      await addDoc(
-        collection(db, "letters"),
-        {
-          ...letterData,
-          createdAt: serverTimestamp()
-        }
-      );
-
-    }
-
-
-    clearLetterForm();
-
-    await loadLetters();
-
-    alert("💌 Surat berhasil disimpan!");
-
-
-  } catch (error) {
-
-    console.error(error);
-
-    alert("Gagal menyimpan surat: " + error.message);
-
-  } finally {
-
-    button.disabled = false;
-
-  }
-
-});
-
-
-// =====================================
-// 15. EDIT LETTER
-// =====================================
-
-function editLetter(id, letter) {
-
-  $("editingLetterId").value = id;
-
-  $("newLetterPassword").value =
-    letter.password || "";
-
-  $("newLetterTitle").value =
-    letter.title || "";
-
-  $("newLetterSubtitle").value =
-    letter.subtitle || "";
-
-  $("newLetterBody").value =
-    letter.body || "";
-
-
-  $("saveLetterBtn").textContent =
-    "💾 Update Surat";
-
-
-  $("ownerPanel").scrollIntoView({
-    behavior: "smooth"
-  });
-
-}
-
-
-// =====================================
-// 16. CLEAR LETTER FORM
-// =====================================
-
-function clearLetterForm() {
-
-  $("editingLetterId").value = "";
-
-  $("newLetterPassword").value = "";
-
-  $("newLetterTitle").value = "";
-
-  $("newLetterSubtitle").value = "";
-
-  $("newLetterBody").value = "";
-
-
-  $("saveLetterBtn").textContent =
-    "＋ Simpan Surat";
-
-}
-
-
-$("cancelEditBtn").addEventListener("click", () => {
-
-  clearLetterForm();
-
-});
-
-
-// =====================================
-// 17. DELETE LETTER
-// =====================================
-
-async function deleteLetter(id) {
-
-  if (!confirm("Yakin ingin menghapus surat ini?")) {
-    return;
-  }
-
-  try {
-
-    await deleteDoc(
-      doc(db, "letters", id)
-    );
-
-    await loadLetters();
-
-    alert("Surat berhasil dihapus!");
-
-  } catch (error) {
-
-    console.error(error);
-
-    alert("Gagal menghapus surat: " + error.message);
-
-  }
-
-}
-
-
-// =====================================
-// 18. OPEN SECRET LETTER
-// =====================================
-
-$("openLetterBtn").addEventListener("click", async () => {
-
-  const password = $("letterPassword").value.trim();
-
-  const result = $("letterResult");
-
-  if (!password) {
-
-    alert("Masukkan password surat terlebih dahulu!");
-
-    return;
-
-  }
-
-
-  const button = $("openLetterBtn");
-
-  try {
-
-    button.disabled = true;
-
-    button.textContent = "Membuka surat...";
-
-    const q = query(
-      collection(db, "letters"),
-      where("password", "==", password)
-    );
-
-    const snapshot = await getDocs(q);
-
-
-    result.replaceChildren();
-
-    result.classList.remove("hidden");
-
-
-    if (snapshot.empty) {
-
-      result.textContent =
-        "Password salah atau surat tidak ditemukan.";
-
-      return;
-
-    }
-
-
-    const letter = snapshot.docs[0].data();
-
-
-    const title = document.createElement("h3");
-
-    title.textContent = letter.title || "";
-
-
-    const subtitle = document.createElement("h4");
-
-    subtitle.textContent = letter.subtitle || "";
-
-
-    const body = document.createElement("p");
-
-    body.textContent = letter.body || "";
-
-
-    result.append(title, subtitle, body);
-
-    result.scrollIntoView({
-      behavior: "smooth",
-      block: "nearest"
-    });
-
-
-  } catch (error) {
-
-    console.error(error);
-
-    result.classList.remove("hidden");
-
-    result.textContent =
-      "Gagal membuka surat. Periksa koneksi dan aturan Firebase.";
-
-  } finally {
-
-    button.disabled = false;
-
-    button.textContent = "Buka Surat 💌";
-
-  }
-
-});
-
-
-// =====================================
-// 19. CHRISTMAS SNOW ANIMATION
-// =====================================
-
-function initChristmasSnow() {
-
-  const canvas = $("snowCanvas");
-
-  if (!canvas) return;
-
-  const ctx = canvas.getContext("2d");
-
-  if (!ctx) return;
-
-  const reducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  ).matches;
-
-  if (reducedMotion) return;
-
-  let width = 0;
-
-  let height = 0;
-
-  let flakes = [];
-
-  let animationId = null;
-
-  const maxFlakes = 120;
-
-
-  function createFlake() {
-
-    return {
-
-      x: Math.random() * width,
-
-      y: Math.random() * height,
-
-      radius: Math.random() * 2.2 + 0.7,
-
-      speed: Math.random() * 1.2 + 0.4,
-
-      wind: Math.random() * 0.5 - 0.25,
-
-      opacity: Math.random() * 0.55 + 0.35,
-
-      phase: Math.random() * Math.PI * 2
-
-    };
-
-  }
-
-
-  function resizeCanvas() {
-
-    const dpr = Math.min(
-      window.devicePixelRatio || 1,
-      2
-    );
-
-    width = window.innerWidth;
-
-    height = window.innerHeight;
-
-    canvas.width = width * dpr;
-
-    canvas.height = height * dpr;
-
-    ctx.setTransform(
-      dpr,
-      0,
-      0,
-      dpr,
-      0,
-      0
-    );
-
-
-    const amount = Math.min(
-      maxFlakes,
-      Math.max(35, Math.floor(width / 10))
-    );
-
-    flakes = Array.from(
-      { length: amount },
-      createFlake
-    );
-
-  }
-
-
-  function animateSnow() {
-
-    ctx.clearRect(0, 0, width, height);
-
-    flakes.forEach((flake) => {
-
-      flake.y += flake.speed;
-
-      flake.phase += 0.015;
-
-      flake.x +=
-        flake.wind + Math.sin(flake.phase) * 0.3;
-
-
-      if (flake.y > height + 5) {
-
-        flake.y = -5;
-
-        flake.x = Math.random() * width;
-
-      }
-
-      if (flake.x > width + 5) {
-        flake.x = -5;
-      }
-
-      if (flake.x < -5) {
-        flake.x = width + 5;
-      }
-
-
-      ctx.beginPath();
-
-      ctx.arc(
-        flake.x,
-        flake.y,
-        flake.radius,
-        0,
-        Math.PI * 2
-      );
-
-      ctx.fillStyle =
-        `rgba(255,255,255,${flake.opacity})`;
-
-      ctx.shadowColor = "#ffffff";
-
-      ctx.shadowBlur = 5;
-
-      ctx.fill();
-
-    });
-
-    ctx.shadowBlur = 0;
-
-    animationId = requestAnimationFrame(animateSnow);
-
-  }
-
-
-  function handleVisibility() {
-
-    if (document.hidden) {
-
-      if (animationId !== null) {
-        cancelAnimationFrame(animationId);
-        animationId = null;
-      }
-
-    } else if (animationId === null) {
-
-      animateSnow();
-
-    }
-
-  }
-
-
-  resizeCanvas();
-
-  window.addEventListener("resize", resizeCanvas);
-
-  document.addEventListener(
-    "visibilitychange",
-    handleVisibility
-  );
-
-  animateSnow();
-
-}
-
-
-// =====================================
-// 20. INITIALIZE WEBSITE
-// =====================================
-
-showVisitor();
-
-initChristmasSnow();
-
-loadSettings();
-
+  initChristmasSnow();
+  loadSettings();
+  loadVisitorQuestions();
 </script>
-
 </body>
 </html>
